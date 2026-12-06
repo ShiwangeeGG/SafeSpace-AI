@@ -1,0 +1,549 @@
+checklist_id: RES-HR-FIRE-001
+
+checklist_name: Residential High-Rise Fire and Life Safety Checklist
+
+occupancy: Residential
+
+occupancy_classification:
+  group: A
+  subdivision: A-4
+  classification_note: >
+    This checklist is intended for high-rise apartment buildings.
+    Verify the actual residential subdivision, building height,
+    approved use, and applicable local requirements before assessment.
+
+purpose: >
+  Provide a structured inspection checklist for identifying fire and life
+  safety risks in residential high-rise buildings, focusing on evacuation,
+  firefighting access, refuge areas, fire protection systems, smoke control,
+  and maintenance.
+
+assessment_status_values:
+  - Compliant
+  - Non-Compliant
+  - Partially Compliant
+  - Not Applicable
+  - Not Verified
+
+inspection_sections:
+
+  - section_id: RES-01
+    section_name: Building Information and Applicability
+    priority: High
+    inspection_items:
+      - item_id: RES-01-01
+        requirement: >
+          Verify the approved residential occupancy classification
+          and applicable subdivision.
+        evidence_required:
+          - Approved building plans
+          - Occupancy certificate
+          - Approved use details
+
+      - item_id: RES-01-02
+        requirement: >
+          Record building height, number of floors, number of towers,
+          basement levels, and relevant building characteristics.
+        evidence_required:
+          - Approved architectural drawings
+          - Building height records
+          - Building information schedule
+
+      - item_id: RES-01-03
+        requirement: >
+          Determine the applicable fire and life safety provisions
+          based on building height, occupancy, design, and approvals.
+        evidence_required:
+          - Approved fire safety plans
+          - Fire authority approvals
+          - Applicable NBC assessment
+
+  - section_id: RES-02
+    section_name: Means of Egress and Staircases
+    priority: Critical
+    inspection_items:
+      - item_id: RES-02-01
+        requirement: >
+          Verify the number, location, arrangement, and capacity
+          of exits against the applicable NBC Part 4 requirements.
+        evidence_required:
+          - Approved egress drawings
+          - Exit capacity calculations
+          - Site inspection records
+        source_reference: NBC Part 4, Clause 4.4
+
+      - item_id: RES-02-02
+        requirement: >
+          Inspect exit staircases and access routes for obstruction,
+          unauthorized storage, and physical damage.
+        evidence_required:
+          - Staircase inspection records
+          - Site photographs
+
+      - item_id: RES-02-03
+        requirement: >
+          For high-rise apartment buildings, verify fire door provisions
+          for staircases against the applicable A-4 requirements.
+          Naturally ventilated exit staircases may have different
+          provisions from other and pressurized staircases.
+        evidence_required:
+          - Staircase ventilation details
+          - Fire door specifications
+          - Approved architectural drawings
+        source_reference: NBC Part 4, Clause 6.1.1.3
+
+      - item_id: RES-02-04
+        requirement: >
+          Inspect staircase and lift lobby doors for proper closing,
+          latching, and unobstructed operation.
+        evidence_required:
+          - Door inspection records
+          - Functional test reports
+
+      - item_id: RES-02-05
+        requirement: >
+          Verify that exit routes, exit signage, and emergency lighting
+          are available and functional at applicable locations.
+        evidence_required:
+          - Exit signage layout
+          - Emergency lighting test records
+          - Site inspection photographs
+
+  - section_id: RES-03
+    section_name: Firefighting Shaft and Firefighter Access
+    priority: Critical
+    inspection_items:
+      - item_id: RES-03-01
+        requirement: >
+          Verify that one firefighting shaft is planned for each
+          residential building or tower as specified in NBC Part 4 Annex E.
+        evidence_required:
+          - Approved firefighting shaft layout
+          - Building fire safety drawings
+        source_reference: NBC Part 4, Annex E, E-2
+
+      - item_id: RES-03-02
+        requirement: >
+          Verify that the firefighting shaft has connectivity directly
+          to exit discharge or through an exit passageway with the
+          specified 120-minute fire resistance.
+        evidence_required:
+          - Approved shaft and exit drawings
+          - Fire resistance specifications
+          - Site inspection records
+        source_reference: NBC Part 4, Annex E, E-2
+
+      - item_id: RES-03-03
+        requirement: >
+          Inspect smoke control arrangements for the staircase and
+          fire lift lobby of the firefighting shaft.
+        evidence_required:
+          - Smoke control design
+          - Pressurization or ventilation specifications
+          - Functional test reports
+        source_reference: NBC Part 4, Annex E, E-2
+
+      - item_id: RES-03-04
+        requirement: >
+          Verify applicable fire lift provisions against the relevant
+          requirements of NBC Part 8, Section 5, as referenced by Annex E.
+        evidence_required:
+          - Lift specifications
+          - Fire lift approval documents
+          - Inspection and maintenance records
+        source_reference: NBC Part 4, Annex E, E-3
+
+  - section_id: RES-04
+    section_name: Refuge Areas and Horizontal Exits
+    priority: Critical
+    inspection_items:
+      - item_id: RES-04-01
+        requirement: >
+          Determine whether refuge areas are required based on
+          building height and the applicable residential provisions.
+        evidence_required:
+          - Building height records
+          - Approved refuge area plans
+          - Occupant load calculations
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-02
+        requirement: >
+          Where refuge areas are required, verify their location,
+          size, accessibility, and arrangement against the applicable
+          NBC provisions.
+        evidence_required:
+          - Refuge area layout
+          - Area calculations
+          - Approved architectural drawings
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-03
+        requirement: >
+          Inspect refuge areas to ensure they remain clear and are
+          not used for storage of combustible materials or for
+          unauthorized electrical or mechanical equipment.
+        evidence_required:
+          - Site photographs
+          - Refuge area inspection records
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-04
+        requirement: >
+          Verify that applicable refuge areas have the required
+          ventilation, emergency lighting, first aid box, fire
+          extinguishers, public address speaker, firefighter talk-back,
+          and drinking water facilities.
+        evidence_required:
+          - Refuge area equipment inventory
+          - Functional test records
+          - Site inspection photographs
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-05
+        requirement: >
+          Verify that refuge areas connect to the firefighting shaft
+          as required and can be approached through an accessible
+          means of egress.
+        evidence_required:
+          - Approved refuge area and shaft drawings
+          - Site inspection records
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-06
+        requirement: >
+          Inspect refuge area signage and verify that it identifies
+          the refuge area and provides information about refuge areas
+          on the floors above and below.
+        evidence_required:
+          - Signage photographs
+          - Refuge area signage schedule
+        source_reference: NBC Part 4, Annex E, E-4
+
+      - item_id: RES-04-07
+        requirement: >
+          Where horizontal exits are provided, inspect the fire door,
+          fire barrier, door operation, and separation arrangements
+          against the applicable provisions.
+        evidence_required:
+          - Horizontal exit drawings
+          - Fire door specifications
+          - Inspection records
+        source_reference: NBC Part 4, Annex E, E-4
+
+  - section_id: RES-05
+    section_name: Fire Compartmentation and Passive Protection
+    priority: Critical
+    inspection_items:
+      - item_id: RES-05-01
+        requirement: >
+          Inspect fire separating walls, floors, partitions, and
+          other fire barriers against the approved fire safety design.
+        evidence_required:
+          - Compartmentation drawings
+          - Fire resistance specifications
+          - Site inspection records
+        source_reference: NBC Part 4, Clause 3.4.5
+
+      - item_id: RES-05-02
+        requirement: >
+          Inspect service shafts, electrical penetrations, cable
+          openings, and duct penetrations for appropriate fire stopping.
+        evidence_required:
+          - Fire stopping details
+          - Service shaft drawings
+          - Site photographs
+
+      - item_id: RES-05-03
+        requirement: >
+          Inspect fire doors for damage, unauthorized hold-open
+          arrangements, missing hardware, and failure to close.
+        evidence_required:
+          - Fire door inspection records
+          - Maintenance records
+
+      - item_id: RES-05-04
+        requirement: >
+          Verify that alterations to apartments, common areas,
+          and building services have not compromised approved
+          fire compartmentation.
+        evidence_required:
+          - Renovation approvals
+          - Updated building drawings
+          - Site inspection records
+
+  - section_id: RES-06
+    section_name: Fire Detection and Alarm Systems
+    priority: Critical
+    inspection_items:
+      - item_id: RES-06-01
+        requirement: >
+          Verify that fire detection and alarm provisions are appropriate
+          for the building's occupancy and height under NBC Part 4.
+        evidence_required:
+          - Approved fire alarm layout
+          - Detector inventory
+          - Commissioning and test records
+        source_reference:
+          - NBC Part 4, Clause 4.9
+          - NBC Part 4, Table 7
+
+      - item_id: RES-06-02
+        requirement: >
+          Inspect fire alarm control panels, manual call points,
+          alarm devices, and relevant system indications for
+          serviceability.
+        evidence_required:
+          - Fire alarm inspection records
+          - Panel event and fault logs
+          - Functional test reports
+
+      - item_id: RES-06-03
+        requirement: >
+          Verify applicable integration between fire detection,
+          smoke management, pressurization, and other life safety systems.
+        evidence_required:
+          - Cause-and-effect matrix
+          - Integrated testing reports
+          - System design documents
+        source_reference: NBC Part 4, Clause 4.9
+
+  - section_id: RES-07
+    section_name: Firefighting Installations and Water Supply
+    priority: Critical
+    inspection_items:
+      - item_id: RES-07-01
+        requirement: >
+          Verify required firefighting installations against the
+          applicable residential occupancy, building height,
+          and NBC Part 4 Table 7.
+        evidence_required:
+          - Approved fire protection drawings
+          - Firefighting installation schedule
+          - Table 7 applicability assessment
+        source_reference:
+          - NBC Part 4, Clause 5.1
+          - NBC Part 4, Table 7
+
+      - item_id: RES-07-02
+        requirement: >
+          Inspect applicable fire extinguishers, hose reels,
+          hydrants, wet risers, down-comers, sprinklers, and
+          other installed firefighting systems.
+        evidence_required:
+          - Equipment inventory
+          - Inspection records
+          - Maintenance and testing reports
+
+      - item_id: RES-07-03
+        requirement: >
+          Verify fire water storage, fire pumps, and distribution
+          arrangements against the applicable building requirements.
+        evidence_required:
+          - Fire water storage details
+          - Pump specifications
+          - Pump test records
+          - Approved fire protection drawings
+
+      - item_id: RES-07-04
+        requirement: >
+          For residential occupancies above 120 m in height,
+          verify whether the sprinkler system is fed from the
+          main and an alternate or standby riser with suitable
+          isolation valves.
+        evidence_required:
+          - Building height records
+          - Sprinkler riser drawings
+          - Valve and system test records
+        source_reference: NBC Part 4, Annex E, E-6
+
+      - item_id: RES-07-05
+        requirement: >
+          Where building height exceeds the applicable thresholds
+          in Annex E, verify additional fire water storage and
+          pump arrangements at higher levels.
+        evidence_required:
+          - Building height records
+          - Fire water storage design
+          - Pump room layout
+          - Approved engineering calculations
+        source_reference: NBC Part 4, Annex E, E-6
+        assessment_note: >
+          Apply only where the specified height conditions are met.
+          Verify the exact design provisions in the source document.
+
+  - section_id: RES-08
+    section_name: Electrical Services and Backup Power
+    priority: High
+    inspection_items:
+      - item_id: RES-08-01
+        requirement: >
+          Verify that electrical installations in multi-storeyed
+          buildings follow the applicable NBC Part 8 provisions
+          and referenced electrical requirements.
+        evidence_required:
+          - Electrical drawings
+          - Inspection reports
+          - Electrical installation approvals
+        source_reference: NBC Part 4, Annex E, E-5
+
+      - item_id: RES-08-02
+        requirement: >
+          Where transformers are installed at higher floors,
+          inspect the separate shaft and applicable 120-minute
+          fire resistance provision for HT cable routing.
+        evidence_required:
+          - Transformer location plans
+          - HT cable shaft drawings
+          - Fire resistance specifications
+        source_reference: NBC Part 4, Annex E, E-5
+
+      - item_id: RES-08-03
+        requirement: >
+          For buildings above 60 m where HT generators are
+          centrally located at ground or first basement level,
+          verify the applicable redundant transformer and
+          HT cable arrangements.
+        evidence_required:
+          - Building height records
+          - Electrical single-line diagrams
+          - Transformer and cable specifications
+        source_reference: NBC Part 4, Annex E, E-5
+
+  - section_id: RES-09
+    section_name: Emergency Preparedness and Fire Safety Audit
+    priority: High
+    inspection_items:
+      - item_id: RES-09-01
+        requirement: >
+          Verify that fire notices and emergency instructions
+          are displayed at prominent locations.
+        evidence_required:
+          - Displayed notices
+          - Site inspection photographs
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: RES-09-02
+        requirement: >
+          Review fire drill arrangements, evacuation instructions,
+          and emergency response responsibilities for residents
+          and building management personnel.
+        evidence_required:
+          - Fire drill reports
+          - Emergency response plan
+          - Training records
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: RES-09-03
+        requirement: >
+          Verify that fire and life safety audits are conducted
+          for buildings exceeding 15 m in height and review the
+          applicable audit records.
+        evidence_required:
+          - Fire and life safety audit reports
+          - Auditor details
+          - Corrective action records
+        source_reference: NBC Part 4, Annex E, E-7
+
+      - item_id: RES-09-04
+        requirement: >
+          Review whether the fire and life safety audit is conducted
+          by a suitably experienced third-party auditor and whether
+          the applicable two-year audit frequency is followed.
+        evidence_required:
+          - Auditor qualification details
+          - Previous audit reports
+          - Audit schedule
+        source_reference: NBC Part 4, Annex E, E-7
+
+  - section_id: RES-10
+    section_name: Fire Brigade Access and Maintenance
+    priority: High
+    inspection_items:
+      - item_id: RES-10-01
+        requirement: >
+          Inspect external fire brigade access routes and firefighting
+          appliance movement areas against approved plans and
+          applicable local authority requirements.
+        evidence_required:
+          - Fire access plans
+          - Site measurements
+          - Obstruction inspection records
+
+      - item_id: RES-10-02
+        requirement: >
+          Verify that firefighting installations, alarm systems,
+          smoke control systems, and other life safety equipment
+          are maintained and periodically tested.
+        evidence_required:
+          - Maintenance logs
+          - Testing reports
+          - Service contracts
+          - Corrective action records
+
+assessment_output:
+  required_fields:
+    - item_id
+    - assessment_status
+    - observation
+    - evidence_reference
+    - identified_risk
+    - recommended_action
+    - reviewer
+    - assessment_date
+
+  rules:
+    - >
+      Assess every item against the actual building condition
+      and applicable approved requirements.
+    - >
+      Mark an item Not Applicable only when the relevant facility
+      or condition does not exist, and record the reason.
+    - >
+      Mark an item Not Verified when sufficient evidence is unavailable.
+    - >
+      A Non-Compliant status must identify the applicable requirement
+      and the supporting inspection observation.
+    - >
+      Do not declare overall legal compliance based only on this checklist.
+
+limitations:
+  - >
+    This checklist is an inspection aid and does not replace the complete
+    NBC, applicable Maharashtra legislation, rules, local fire authority
+    requirements, or approved building plans.
+  - >
+    Refuge area requirements vary according to building height,
+    apartment configuration, balconies, and applicable occupancy provisions.
+  - >
+    Fire protection requirements must be checked against the actual
+    building height and applicable Table 7 provisions.
+  - >
+    Requirements for other residential subdivisions must not be
+    automatically inferred from A-4 provisions.
+  - >
+    The checklist does not replace inspection by qualified fire safety
+    professionals or the competent authority.
+
+source_documents:
+  - name: National Building Code of India 2016, Part 4
+    relevant_references:
+      - Clause 3.4.5
+      - Clause 4.4
+      - Clause 4.9
+      - Clause 4.11
+      - Clause 5.1
+      - Table 7
+      - Clause 6.1.1.3
+      - Annex E, E-1 to E-7
+  - name: Maharashtra Fire Prevention and Life Safety Measures Act, 2006
+    usage: Applicable statutory framework
+  - name: Maharashtra Fire Prevention and Life Safety Measures Rules, 2009
+    usage: Applicable procedural and compliance framework
+
+source_note: >
+  This checklist is based primarily on the uploaded NBC 2016 Part 4
+  material. Annex E provides the high-rise provisions. Verify all
+  individual requirements against the complete current source,
+  applicable Maharashtra rules, local approvals, and building-specific
+  design conditions.

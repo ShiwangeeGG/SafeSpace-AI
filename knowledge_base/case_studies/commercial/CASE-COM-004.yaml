@@ -5,9 +5,9 @@ incident_name: Times Tower Fire
 incident_date: 2024-09-06
 
 location:
-city: Mumbai
-state: Maharashtra
-country: India
+  city: Mumbai
+  state: Maharashtra
+  country: India
 
 occupancy_type: Business
 
@@ -26,11 +26,11 @@ fatalities: 0
 injuries: 0
 
 summary: >
-A fire occurred within an electrical service duct
-inside Times Tower at Kamala Mills. The fire spread
-vertically through utility shafts and external facade
-elements, demonstrating the risks associated with
-service penetrations and facade fire spread.
+  A fire occurred within an electrical service duct
+  inside Times Tower at Kamala Mills. The fire spread
+  vertically through utility shafts and external facade
+  elements, demonstrating the risks associated with
+  service penetrations and facade fire spread.
 
 root_causes:
 

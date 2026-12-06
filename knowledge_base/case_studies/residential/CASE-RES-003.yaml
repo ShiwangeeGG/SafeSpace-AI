@@ -5,9 +5,9 @@ incident_name: Delhi Apartment Fire Pattern
 incident_date: Multiple Incidents
 
 location:
-city: Delhi
-state: Delhi
-country: India
+  city: Delhi
+  state: Delhi
+  country: India
 
 occupancy_type: Residential
 
@@ -27,10 +27,10 @@ fatalities: Variable
 injuries: Variable
 
 summary: >
-Apartment fire incidents in Delhi have commonly
-involved electrical faults, LPG-related fires,
-storage of combustible materials, and delayed
-evacuation from densely populated residential blocks.
+  Apartment fire incidents in Delhi have commonly
+  involved electrical faults, LPG-related fires,
+  storage of combustible materials, and delayed
+  evacuation from densely populated residential blocks.
 
 root_causes:
 

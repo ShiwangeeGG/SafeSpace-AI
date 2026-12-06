@@ -7,8 +7,8 @@ category: Fire Load
 risk_level: High
 
 risk_description: >
-Excessive combustible materials increase
-fire intensity and fire spread potential.
+  Excessive combustible materials increase
+  fire intensity and fire spread potential.
 
 why_it_is_dangerous:
 
@@ -62,4 +62,4 @@ retrieval_keywords:
 - fire load
 
 source:
-document: Risk Patterns Layer
+  document: Risk Patterns Layer

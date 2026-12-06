@@ -5,9 +5,9 @@ incident_name: Kamala Mills Rooftop Fire
 incident_date: 2017-12-29
 
 location:
-city: Mumbai
-state: Maharashtra
-country: India
+  city: Mumbai
+  state: Maharashtra
+  country: India
 
 occupancy_type: Assembly
 
@@ -28,12 +28,12 @@ fatalities: 14
 injuries: 55
 
 summary: >
-A major fire occurred at Mojo's Bistro and 1 Above
-restaurants within Kamala Mills Compound. The fire
-originated from burning hookah embers and rapidly
-spread through combustible rooftop decorations and
-temporary structures. Multiple fire safety failures
-significantly increased casualties.
+  A major fire occurred at Mojo's Bistro and 1 Above
+  restaurants within Kamala Mills Compound. The fire
+  originated from burning hookah embers and rapidly
+  spread through combustible rooftop decorations and
+  temporary structures. Multiple fire safety failures
+  significantly increased casualties.
 
 root_causes:
 

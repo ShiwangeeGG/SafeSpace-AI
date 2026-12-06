@@ -5,9 +5,9 @@ incident_name: Surat Coaching Centre Fire
 incident_date: 2019-05-24
 
 location:
-city: Surat
-state: Gujarat
-country: India
+  city: Surat
+  state: Gujarat
+  country: India
 
 occupancy_type: Educational
 
@@ -27,11 +27,11 @@ fatalities: 22
 injuries: 15
 
 summary: >
-A major fire occurred at a coaching centre operating
-on the upper floors of a commercial building. The fire
-spread rapidly through temporary structures and
-combustible roofing materials. Many students became
-trapped due to inadequate evacuation provisions.
+  A major fire occurred at a coaching centre operating
+  on the upper floors of a commercial building. The fire
+  spread rapidly through temporary structures and
+  combustible roofing materials. Many students became
+  trapped due to inadequate evacuation provisions.
 
 root_causes:
 

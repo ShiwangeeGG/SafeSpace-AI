@@ -1,0 +1,108 @@
+gap_id: GAP-009
+
+gap_name: Missing Fire Command Centre
+
+category: Fire Safety Management and Emergency Coordination
+
+affected_occupancies:
+  - Residential
+  - Hospital
+  - Assembly
+  - Mercantile
+  - Educational
+  - Business
+  - Industrial
+  - Mixed Occupancy
+
+risk_level: Critical
+
+compliance_issue: >
+  A required fire command centre is absent, inadequately equipped,
+  inaccessible, or unable to perform its intended fire safety
+  monitoring and emergency coordination functions.
+
+why_it_is_dangerous:
+  - Delayed identification and communication of fire emergencies
+  - Poor coordination between building personnel and responding firefighters
+  - Difficulty monitoring fire alarm and smoke management systems
+  - Delayed access to building layouts and firefighting installation information
+  - Reduced ability to coordinate emergency response activities
+
+related_regulations:
+  - NBC Part 4 Section 3.4.12 - Fire Command Centre
+  - Mumbai Fire Brigade CFO Guidelines - Fire Control Room
+
+related_risk_patterns:
+  - maintenance_failures
+  - evacuation_failures
+
+immediate_actions:
+  - Confirm whether a fire command centre or designated fire control room is provided where required
+  - Verify that the room is accessible to authorised fire safety personnel
+  - Confirm availability of the main fire alarm panel and emergency communication facilities
+  - Ensure that current floor plans and firefighting installation details are accessible
+  - Report missing or non-functional critical monitoring and communication facilities
+
+short_term_actions:
+  - Assess the room's location and direct accessibility
+  - Inspect fire-resisting walls, fire door, and emergency lighting
+  - Verify availability and operation of the main fire alarm panel
+  - Check communication arrangements, including the public address system
+  - Verify monitoring facilities for fire alarm, pressurization, and smoke management systems
+  - Maintain two sets of laminated and bound floor plans showing firefighting equipment and installations
+  - Assign responsible trained personnel for fire safety coordination
+
+long_term_actions:
+  - Establish or upgrade the fire command centre in accordance with applicable requirements
+  - Provide the required fire-resisting construction and emergency lighting
+  - Integrate applicable fire alarm, pressurization, and smoke management monitoring facilities
+  - Establish documented emergency communication and coordination procedures
+  - Assign responsibility for maintaining fire safety services and firefighting installations
+  - Conduct periodic inspections of equipment, documentation, and communication facilities
+  - Coordinate fire safety operations with security, electrical, and civil maintenance teams
+
+required_facilities:
+  - Main Fire Alarm Panel
+  - Public Address and Communication System
+  - Fire Alarm Monitoring
+  - Pressurization System Monitoring
+  - Smoke Management System Monitoring
+  - Building Floor Plans
+  - Firefighting Equipment and Installation Details
+  - Emergency Lighting
+
+priority_level: Critical
+
+retrieval_keywords:
+  - missing fire command centre
+  - missing fire control room
+  - fire command centre not provided
+  - fire alarm monitoring room
+  - inadequate fire control facilities
+  - fire emergency coordination
+  - missing floor plans
+  - fire command centre accessibility
+  - fire control room equipment
+  - emergency communication failure
+
+source:
+  document: National Building Code of India 2016 Part 4
+  references:
+    - Section 3.4.12(a) - Location, direct access, fire alarm panel and communication system
+    - Section 3.4.12(b) - Fire-resisting construction, fire door, emergency lighting and system monitoring
+    - Section 3.4.12(c) - Floor plans and firefighting installation details
+    - Section 3.4.12(d) - Responsibilities of fire command centre staff
+  additional_source:
+    document: Mumbai Fire Brigade CFO Guidelines
+    reference:
+      - Section 19 - Fire Control Room
+    source_type: Local fire authority guideline
+  source_type: Technical code and local fire authority guideline
+  note: >
+    Apply the relevant NBC provisions and local fire authority
+    requirements according to the building, occupancy, approval
+    conditions, and applicable jurisdiction. The Mumbai CFO
+    guideline should not automatically be treated as a nationwide
+    requirement.
+
+  recommendation_source: SafeSpace AI Recommendation Layer

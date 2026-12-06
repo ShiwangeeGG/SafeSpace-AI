@@ -1,0 +1,90 @@
+gap_id: GAP-011
+
+gap_name: Poor Fire Compartmentation
+
+category: Fire Prevention and Containment
+
+affected_occupancies:
+  - Residential
+  - Hospital
+  - Assembly
+  - Mercantile
+  - Educational
+  - Industrial
+  - Hazardous
+  - Mixed Occupancy
+
+risk_level: Critical
+
+compliance_issue: >
+  Fire-resistant walls, floors, doors, service shafts,
+  or other compartmentation elements are missing,
+  damaged, improperly protected, or inadequately maintained,
+  compromising the intended separation between building areas.
+
+why_it_is_dangerous:
+  - Fire may spread beyond its area of origin
+  - Smoke and hot gases may travel between floors
+  - Escape routes may become smoke affected
+  - Fire containment and firefighting operations may become difficult
+  - Occupants in other compartments may be exposed to danger
+
+related_regulations:
+  - NBC Part 4 Section 3.4.5
+  - Openings in Fire Resistant Walls and Floors
+  - Service Ducts and Shafts
+  - Vertical Openings
+  - Fire Door Assemblies
+
+related_risk_patterns:
+  - smoke_spread_risks
+  - evacuation_failures
+  - maintenance_failures
+
+immediate_actions:
+  - Identify visibly damaged fire barriers and fire doors
+  - Report unprotected openings in fire-resisting walls and floors
+  - Identify compromised service penetrations and shaft enclosures
+  - Escalate critical defects to the responsible fire safety professional
+
+short_term_actions:
+  - Inspect fire doors, frames, and associated hardware
+  - Inspect service ducts and shafts for missing or damaged fire protection
+  - Check fire-stopping around relevant service penetrations
+  - Review openings in fire-resistant walls and floors against approved plans
+  - Document defects and arrange appropriate corrective work
+
+long_term_actions:
+  - Restore fire barriers and compartment boundaries to the approved design
+  - Provide appropriate fire-resisting assemblies for protected openings
+  - Repair or replace defective fire doors and associated components
+  - Maintain records of compartmentation inspections and repairs
+  - Establish periodic inspections of fire-stopping and service shafts
+
+priority_level: Critical
+
+retrieval_keywords:
+  - poor fire compartmentation
+  - damaged fire resistant walls
+  - missing fire barriers
+  - unprotected wall openings
+  - unsealed service penetrations
+  - defective fire doors
+  - fire stopping defects
+  - smoke spread between floors
+  - compromised compartment boundaries
+
+source:
+  document: National Building Code of India 2016 Part 4
+  references:
+    - Section 3.4.5.1 - Openings in fire-resistant walls and floors
+    - Section 3.4.5.2 - Openings in fire-resistant walls and floors
+    - Section 3.4.5.4 - Service ducts and shafts
+    - Section 3.4.5.6 - Vertical openings
+  source_type: Technical code
+  note: >
+    Fire-resistance ratings and protection requirements depend
+    on the applicable construction type and specific provision.
+    Verify the relevant clause before making a compliance decision.
+
+  recommendation_source: SafeSpace AI Recommendation Layer

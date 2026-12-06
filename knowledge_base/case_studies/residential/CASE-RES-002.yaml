@@ -5,9 +5,9 @@ incident_name: Mumbai High Rise Residential Fire Pattern
 incident_date: Multiple Incidents
 
 location:
-city: Mumbai
-state: Maharashtra
-country: India
+  city: Mumbai
+  state: Maharashtra
+  country: India
 
 occupancy_type: Residential
 
@@ -26,10 +26,10 @@ fatalities: Variable
 injuries: Variable
 
 summary: >
-Multiple residential tower fires in Mumbai have
-demonstrated recurring challenges involving facade
-fire spread, electrical faults, smoke migration,
-and difficulties associated with high-rise evacuation.
+  Multiple residential tower fires in Mumbai have
+  demonstrated recurring challenges involving facade
+  fire spread, electrical faults, smoke migration,
+  and difficulties associated with high-rise evacuation.
 
 root_causes:
 

@@ -5,9 +5,9 @@ incident_name: AMRI Hospital Fire
 incident_date: 2011-12-09
 
 location:
-city: Kolkata
-state: West Bengal
-country: India
+  city: Kolkata
+  state: West Bengal
+  country: India
 
 occupancy_type: Institutional
 
@@ -27,10 +27,10 @@ fatalities: 90
 injuries: 50+
 
 summary: >
-A major fire originated in the basement of AMRI Hospital
-and spread toxic smoke throughout the building. Most
-fatalities resulted from smoke inhalation among patients
-who were unable to self-evacuate.
+  A major fire originated in the basement of AMRI Hospital
+  and spread toxic smoke throughout the building. Most
+  fatalities resulted from smoke inhalation among patients
+  who were unable to self-evacuate.
 
 root_causes:
 

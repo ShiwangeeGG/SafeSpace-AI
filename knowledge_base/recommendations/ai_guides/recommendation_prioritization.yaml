@@ -1,0 +1,170 @@
+guide_id: AI-GUIDE-003
+
+guide_name: Recommendation Prioritization
+
+category: AI Reasoning Principles
+
+core_principle: >
+  Recommendations must be prioritized according to life safety
+  impact, urgency, fire risk, occupant vulnerability, and
+  applicable compliance requirements. The highest priority
+  should address the most serious potential threat to life.
+
+prioritization_factors:
+  life_safety_impact:
+    weight: Critical
+    description: >
+      Potential for injury, fatalities, smoke exposure,
+      or unsafe evacuation conditions.
+
+  risk_severity:
+    weight: Critical
+    description: >
+      Severity of the identified fire hazard and its
+      potential consequences.
+
+  evacuation_impact:
+    weight: High
+    description: >
+      Effect on the ability of occupants to reach
+      a place of safety.
+
+  system_failure:
+    weight: High
+    description: >
+      Availability and operational condition of required
+      fire detection, suppression, and firefighting systems.
+
+  occupancy_vulnerability:
+    weight: High
+    description: >
+      Additional considerations arising from occupant
+      mobility, familiarity, density, and evacuation needs.
+
+  compliance_impact:
+    weight: High
+    description: >
+      Whether an identified condition violates an
+      applicable and verified regulatory requirement.
+
+priority_levels:
+  critical:
+    description: >
+      Immediate or potentially imminent threats to life
+      or critical failures that significantly compromise
+      fire safety.
+    response:
+      - Recommend immediate emergency action where necessary
+      - Escalate to responsible emergency or fire safety personnel
+      - Identify temporary risk controls where appropriate
+
+  high:
+    description: >
+      Serious fire safety deficiencies requiring urgent
+      corrective action.
+    response:
+      - Recommend urgent technical assessment
+      - Identify responsible corrective actions
+      - Recommend prompt restoration of affected systems
+
+  medium:
+    description: >
+      Deficiencies that require planned improvement
+      to reduce fire risk or improve compliance.
+    response:
+      - Recommend scheduled corrective work
+      - Establish inspection and monitoring arrangements
+
+  low:
+    description: >
+      Preventive improvements and routine maintenance
+      that support continued fire safety.
+    response:
+      - Recommend preventive maintenance
+      - Monitor the condition periodically
+
+prioritization_rules:
+  - Address immediate threats to human life before property protection
+  - Prioritize blocked exits and compromised evacuation routes
+  - Consider smoke spread and fire containment failures
+  - Escalate critical failures of required fire protection systems
+  - Consider occupant vulnerability when ranking similar risks
+  - Consider the severity and evidence of each compliance gap
+  - Do not rank issues solely by the number of identified defects
+  - Do not downgrade a serious risk because documentation is unavailable
+  - Do not classify every compliance gap as a critical emergency
+  - Reassess priorities when new inspection or operational evidence becomes available
+
+occupancy_escalation:
+  hospital:
+    considerations:
+      - Patients requiring assisted evacuation
+      - Critical care and life-support areas
+      - Medical gas and oxygen-related hazards
+
+  assembly:
+    considerations:
+      - High occupant density
+      - Crowd movement and congestion
+      - Emergency communication effectiveness
+
+  hazardous:
+    considerations:
+      - Explosion potential
+      - Toxic substance release
+      - Hazardous material storage
+
+  residential:
+    considerations:
+      - Sleeping occupants
+      - Multiple floors
+      - Occupants requiring evacuation assistance
+
+  high_rise:
+    considerations:
+      - Vertical evacuation challenges
+      - Firefighter access
+      - Smoke movement through shafts and vertical openings
+
+conflict_resolution:
+  multiple_critical_issues:
+    approach: >
+      Identify immediate life safety threats first.
+      Where multiple critical issues exist, recommend
+      appropriate parallel emergency actions rather than
+      assuming only one issue can be addressed.
+
+  compliance_and_risk_conflict:
+    approach: >
+      Evaluate actual risk and verified compliance
+      requirements separately. Do not allow a lower
+      administrative priority to override an immediate
+      life safety concern.
+
+  insufficient_evidence:
+    approach: >
+      State what is known and unknown. Recommend the
+      necessary inspection or verification before
+      assigning an unsupported priority.
+
+output_requirements:
+  - Provide a priority level for every recommendation
+  - Explain the reason for the assigned priority
+  - Identify the supporting risk pattern or compliance gap
+  - Distinguish immediate actions from planned improvements
+  - Identify uncertainty and missing evidence
+  - Avoid presenting an internal priority level as an official legal classification
+
+ai_reasoning_goal: >
+  Enable SafeSpace AI to rank multiple fire safety
+  recommendations consistently, account for occupancy
+  vulnerability, resolve competing priorities, and
+  place immediate life safety concerns first.
+
+source:
+  document: SafeSpace AI Internal Reasoning Framework
+  source_type: AI reasoning guidance
+  note: >
+    Priority levels are internal recommendation categories.
+    They are not official statutory risk classifications
+    and must not be presented as such.

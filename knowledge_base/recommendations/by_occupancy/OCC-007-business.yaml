@@ -49,6 +49,7 @@ high_priority_systems:
 related_case_studies:
 
 - Times Tower Fire
+
 ai_reasoning_hints:
 
 - Focus on electrical ignition sources
@@ -60,4 +61,4 @@ retrieval_keywords:
 - business occupancy
 
 source:
-document: NBC Part 4 Fire and Life Safety
+  document: NBC Part 4 Fire and Life Safety

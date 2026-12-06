@@ -1,0 +1,272 @@
+pattern_id: OCC-PATTERN-001
+
+pattern_name: Occupancy-Based Fire Risk Patterns
+
+category: Occupancy Risk Intelligence
+
+core_principle: >
+  SafeSpace AI must consider the building's occupancy, typical occupants,
+  activities, evacuation characteristics, and fire hazards before generating
+  recommendations. Occupancy patterns provide contextual guidance and must
+  not be treated as universal regulatory requirements.
+
+occupancy_patterns:
+
+  residential:
+    typical_occupants:
+      - Residents
+      - Children
+      - Elderly individuals
+      - Visitors
+    common_fire_risks:
+      - Electrical faults
+      - Cooking-related fires
+      - LPG leakage
+      - Blocked escape routes
+      - Storage in common areas
+    evacuation_considerations:
+      - Residents may be asleep when a fire starts.
+      - Occupants may be unfamiliar with emergency procedures.
+      - High-rise buildings may require longer evacuation times.
+    priority_focus:
+      - Early fire detection
+      - Clear escape routes
+      - Functional fire alarms
+      - Staircase protection
+      - Emergency communication
+
+  hospital:
+    typical_occupants:
+      - Patients
+      - Medical staff
+      - Visitors
+      - Patients with limited mobility
+    common_fire_risks:
+      - Electrical equipment failures
+      - Medical oxygen-related fire hazards
+      - Storage of combustible materials
+      - Kitchen and laundry operations
+      - Fire compartmentation failures
+    evacuation_considerations:
+      - Some patients cannot evacuate independently.
+      - Medical equipment and treatment may need to continue during evacuation.
+      - Horizontal evacuation may be necessary where supported by the building's design and emergency plan.
+    priority_focus:
+      - Compartmentation
+      - Fire detection and alarm systems
+      - Staff emergency training
+      - Protected evacuation routes
+      - Firefighting system readiness
+
+  assembly:
+    typical_occupants:
+      - Large groups of visitors
+      - Event attendees
+      - Staff
+      - Temporary occupants unfamiliar with the premises
+    common_fire_risks:
+      - Overcrowding
+      - Blocked exits
+      - Temporary electrical installations
+      - Stage and decorative materials
+      - Kitchen and catering operations
+    evacuation_considerations:
+      - High occupant density can cause congestion.
+      - Visitors may not know exit locations.
+      - Panic and poor crowd management can delay evacuation.
+    priority_focus:
+      - Exit availability
+      - Occupant load management
+      - Emergency announcements
+      - Exit signage
+      - Crowd evacuation planning
+
+  mercantile:
+    typical_occupants:
+      - Customers
+      - Retail employees
+      - Security personnel
+      - Delivery workers
+    common_fire_risks:
+      - Combustible merchandise
+      - Storage in circulation areas
+      - Electrical equipment
+      - Food court and kitchen operations
+      - Blocked exits
+    evacuation_considerations:
+      - Customers may be unfamiliar with the layout.
+      - Storage and display arrangements can obstruct escape routes.
+      - Large floor areas may complicate evacuation.
+    priority_focus:
+      - Clear exit routes
+      - Fire detection
+      - Sprinkler and firefighting readiness
+      - Emergency announcements
+      - Storage management
+
+  educational:
+    typical_occupants:
+      - Students
+      - Teachers
+      - Administrative staff
+      - Visitors
+    common_fire_risks:
+      - Laboratory chemicals
+      - Electrical equipment
+      - Kitchen and canteen operations
+      - Combustible classroom materials
+      - Overcrowded circulation areas
+    evacuation_considerations:
+      - Younger students may require supervision.
+      - Occupants may move in large groups.
+      - Laboratories may contain specialized hazards.
+    priority_focus:
+      - Alarm and detection systems
+      - Clear evacuation routes
+      - Staff responsibilities
+      - Laboratory safety
+      - Regular evacuation drills
+
+  business:
+    typical_occupants:
+      - Office employees
+      - Visitors
+      - Contractors
+      - Maintenance staff
+    common_fire_risks:
+      - Electrical equipment
+      - Server and IT rooms
+      - Electrical distribution panels
+      - Pantry and kitchen areas
+      - Storage of combustible materials
+    evacuation_considerations:
+      - Occupants may be unfamiliar with the building.
+      - Server rooms and electrical spaces may have specialized hazards.
+      - High-rise offices may require coordinated evacuation procedures.
+    priority_focus:
+      - Fire detection
+      - Alarm and communication systems
+      - Protected escape routes
+      - Electrical safety
+      - Emergency response coordination
+
+  industrial:
+    typical_occupants:
+      - Factory workers
+      - Supervisors
+      - Maintenance personnel
+      - Contractors
+    common_fire_risks:
+      - Industrial machinery
+      - Hot work
+      - Flammable liquids
+      - Combustible dust
+      - Chemical processes
+    evacuation_considerations:
+      - Workers may be exposed to process-related hazards.
+      - Machinery shutdown may be necessary.
+      - Emergency responders may need hazard and process information.
+    priority_focus:
+      - Hazard identification
+      - Fire suppression systems
+      - Emergency shutdown procedures
+      - Fire brigade access
+      - Worker training
+
+  storage:
+    typical_occupants:
+      - Warehouse workers
+      - Supervisors
+      - Delivery personnel
+    common_fire_risks:
+      - High combustible storage loads
+      - Storage height and arrangement
+      - Narrow aisles
+      - Electrical equipment
+      - Material handling operations
+    evacuation_considerations:
+      - Large storage areas can make fire detection difficult.
+      - Storage arrangements may obstruct access and escape.
+      - Fire spread can be influenced by stored materials and arrangement.
+    priority_focus:
+      - Storage configuration
+      - Fire detection and suppression
+      - Clear aisles
+      - Fire brigade access
+      - Inventory hazard identification
+
+  hazardous:
+    typical_occupants:
+      - Process operators
+      - Technical staff
+      - Maintenance personnel
+      - Emergency responders
+    common_fire_risks:
+      - Flammable gases
+      - Flammable liquids
+      - Reactive chemicals
+      - Explosive atmospheres
+      - Process equipment failures
+    evacuation_considerations:
+      - Some incidents may require immediate isolation or specialized response.
+      - Exposure risks may extend beyond the building.
+      - Emergency responders require accurate hazard information.
+    priority_focus:
+      - Hazard containment
+      - Emergency isolation
+      - Specialized fire protection
+      - Emergency response planning
+      - Hazard communication
+
+  mixed_occupancy:
+    typical_occupants:
+      - Residents
+      - Employees
+      - Customers
+      - Visitors
+    common_fire_risks:
+      - Different fire hazards across occupancy zones
+      - Shared escape routes
+      - Inadequate separation between uses
+      - Conflicting emergency procedures
+      - Shared firefighting infrastructure failures
+    evacuation_considerations:
+      - Different occupant groups may need different evacuation arrangements.
+      - Fire in one occupancy may affect other areas.
+      - Shared systems and escape routes require coordinated planning.
+    priority_focus:
+      - Occupancy-specific risk assessment
+      - Fire compartmentation
+      - Shared escape route protection
+      - Integrated alarm systems
+      - Coordinated emergency procedures
+
+reasoning_rules:
+
+  - Identify the primary occupancy before selecting recommendations.
+  - Consider secondary occupancies in mixed-use buildings.
+  - Do not assume all occupants can evacuate independently.
+  - Escalate attention where occupants have limited mobility or require assistance.
+  - Consider occupant density and familiarity with escape routes.
+  - Consider the activities and materials present in the building.
+  - Use occupancy patterns as contextual guidance, not proof of non-compliance.
+  - Verify regulatory requirements against applicable source documents.
+
+limitations:
+  - These patterns describe common risks and are not exhaustive.
+  - Actual risk depends on building design, condition, operations, and management.
+  - Occupancy classification must be verified against applicable regulations.
+  - Recommendations must not be based on occupancy labels alone.
+
+ai_reasoning_goal: >
+  Help SafeSpace AI understand how building occupancy changes fire risk,
+  evacuation complexity, and recommendation priorities so that its responses
+  are relevant to the people and activities within each building.
+
+source:
+  name: SafeSpace AI Internal Knowledge Framework
+  source_type: AI reasoning guidance
+  source_note: >
+    This file contains generalized occupancy-based reasoning patterns.
+    It does not establish statutory requirements or replace occupancy
+    classification under applicable regulations.

@@ -5,10 +5,9 @@ incident_name: Rajkot TRP Gaming Zone Fire
 incident_date: 2024-05-25
 
 location:
-city: Rajkot
-state: Gujarat
-country: India
-
+  city: Rajkot
+  state: Gujarat
+  country: India
 occupancy_type: Assembly
 
 building_type:
@@ -27,11 +26,11 @@ fatalities: 27
 injuries: 20
 
 summary: >
-A major fire occurred at the TRP Gaming Zone in Rajkot.
-The fire spread rapidly through temporary structures,
-combustible materials, and enclosed recreational areas.
-The incident highlighted severe compliance failures and
-lack of fire safety approvals.
+  A major fire occurred at the TRP Gaming Zone in Rajkot.
+  The fire spread rapidly through temporary structures,
+  combustible materials, and enclosed recreational areas.
+  The incident highlighted severe compliance failures and
+  lack of fire safety approvals.
 
 root_causes:
 

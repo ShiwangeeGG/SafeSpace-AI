@@ -1,0 +1,51 @@
+source_metadata:
+  folder: by_occupancy
+  knowledge_domain: occupancy_based_fire_safety_recommendations
+  description: >
+    Occupancy-specific fire safety recommendation patterns.
+    These files help tailor recommendations to the building's
+    occupancy type, associated hazards, and evacuation needs.
+
+  knowledge_files:
+    occupancy_recommendations:
+      description: >
+        Recommendations associated with individual occupancy categories.
+      file_pattern: "OCC-*.yaml"
+
+    occupancy_patterns:
+      file: occupancy_patterns.yaml
+      description: >
+        Cross-occupancy patterns covering typical risks,
+        evacuation considerations, and priority focus areas.
+
+  occupancy_categories:
+    - mixed
+    - residential
+    - educational
+    - institutional
+    - hospital
+    - assembly
+    - business
+    - mercantile
+    - industrial
+    - storage
+    - hazardous
+
+  recommendation_principles:
+    - Consider occupancy-specific hazards.
+    - Account for occupant mobility and evacuation requirements.
+    - Prioritize immediate threats to life safety.
+    - Distinguish mandatory compliance gaps from additional risk-reduction measures.
+    - Avoid assuming that one occupancy's requirements apply to another.
+
+  source_handling:
+    - Treat regulatory references as authoritative only when verified against the cited source.
+    - Use recommendations as guidance, not as substitutes for legal requirements.
+    - Check building-specific applicability before suggesting corrective actions.
+    - Do not invent clause numbers, dimensions, or compliance thresholds.
+
+  limitations:
+    - Occupancy patterns are general guidance.
+    - Actual requirements depend on building configuration and applicable regulations.
+    - Final compliance decisions require verification by competent professionals
+      and the relevant fire authority.

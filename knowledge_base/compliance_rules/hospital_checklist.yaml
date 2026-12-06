@@ -1,0 +1,453 @@
+checklist_id: HOSPITAL-FIRE-001
+
+checklist_name: Hospital Fire and Life Safety Checklist
+
+occupancy: Hospital
+
+occupancy_classification:
+  group: Institutional
+  subdivision: C-1
+  classification_note: >
+    Verify the actual occupancy classification and applicable provisions
+    against the approved building plans and applicable regulations.
+
+purpose: >
+  Provide a structured inspection checklist for identifying fire and life
+  safety concerns in hospital buildings, with particular attention to
+  patients who may require assistance during evacuation.
+
+assessment_status_values:
+  - Compliant
+  - Non-Compliant
+  - Partially Compliant
+  - Not Applicable
+  - Not Verified
+
+inspection_sections:
+
+  - section_id: HOSP-01
+    section_name: Compartmentation and Fire Separation
+    priority: Critical
+    inspection_items:
+      - item_id: HOSP-01-01
+        requirement: >
+          Verify that hospital compartmentation meets the applicable
+          requirements of NBC Part 4, Clause 4.5.2.
+        evidence_required:
+          - Approved fire compartmentation plans
+          - Site inspection records
+          - Fire barrier and fire door details
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-01-02
+        requirement: >
+          Verify that operation theatres, delivery rooms, intensive care
+          units, recovery rooms, and similar areas housing patients unable
+          to preserve themselves are fire and smoke separated from adjoining
+          areas with the specified minimum 120-minute rating.
+        evidence_required:
+          - Fire-rated wall and door specifications
+          - Approved architectural drawings
+          - Inspection of fire and smoke barriers
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-01-03
+        requirement: >
+          Inspect compartment boundaries, openings, service penetrations,
+          and fire doors for damage, unauthorized alterations, or gaps.
+        evidence_required:
+          - Site inspection photographs
+          - Fire-stopping details
+          - Maintenance and inspection records
+        assessment_note: >
+          This is an inspection procedure supporting verification of
+          applicable compartmentation provisions.
+
+      - item_id: HOSP-01-04
+        requirement: >
+          Verify that exit access corridors connecting hospital compartments
+          are divided at compartment intersections by fire doors having
+          the specified 120-minute fire rating.
+        evidence_required:
+          - Compartment layout
+          - Fire door specifications
+          - Door inspection records
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+  - section_id: HOSP-02
+    section_name: Patient Evacuation and Means of Egress
+    priority: Critical
+    inspection_items:
+      - item_id: HOSP-02-01
+        requirement: >
+          Verify that each compartment can accommodate its own patients
+          and patients from an adjoining compartment during the applicable
+          evacuation scenario.
+        evidence_required:
+          - Compartment capacity calculations
+          - Patient evacuation plan
+          - Approved compartmentation drawings
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-02
+        requirement: >
+          Check that the hospital evacuation strategy accounts for
+          progressive evacuation and the movement of patients who cannot
+          evacuate independently.
+        evidence_required:
+          - Progressive evacuation plan
+          - Emergency response procedures
+          - Staff training records
+        source_reference: NBC Part 4, hospital occupancy provisions
+
+      - item_id: HOSP-02-03
+        requirement: >
+          Verify that aisles, corridors, and ramps used for patient movement
+          have a minimum width of 2.4 m throughout.
+        evidence_required:
+          - Measured corridor and ramp widths
+          - Approved floor plans
+          - Site inspection photographs
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-04
+        requirement: >
+          Verify that aisles, corridors, and ramps in areas not intended
+          for housing, treatment, or use of inpatients are not less than
+          1.5 m wide.
+        evidence_required:
+          - Site measurements
+          - Approved floor plans
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-05
+        requirement: >
+          Verify that exits from hospital or infirmary sections are not
+          less than 2.0 m wide.
+        evidence_required:
+          - Exit width measurements
+          - Approved egress drawings
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-06
+        requirement: >
+          Verify patient-room and ward door widths against the applicable
+          patient-bed occupancy and evacuation requirements.
+        evidence_required:
+          - Door width measurements
+          - Room and ward occupancy details
+          - Approved architectural drawings
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+        assessment_note: >
+          The specified widths vary by room and ward configuration.
+          Check the exact applicable provision rather than applying
+          one width to every patient-care area.
+
+      - item_id: HOSP-02-07
+        requirement: >
+          Verify that sleeping accommodation or suites exceeding 100 m2
+          have at least two doorways leading to exit access corridors.
+        evidence_required:
+          - Room area measurements
+          - Door and egress layout
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-08
+        requirement: >
+          Verify that patient evacuation corridors do not have a floor
+          gradient steeper than 1 in 12 to the horizontal.
+        evidence_required:
+          - Ramp and corridor gradient measurements
+          - Site inspection records
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-02-09
+        requirement: >
+          Verify that critical patients and patients incapable of
+          self-preservation with physical impairment are housed within
+          the applicable 30 m building-height limit.
+        evidence_required:
+          - Floor and building-height information
+          - Patient-care area layout
+          - Approved building plans
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+  - section_id: HOSP-03
+    section_name: Basement and Laboratory Safety
+    priority: High
+    inspection_items:
+      - item_id: HOSP-03-01
+        requirement: >
+          Check that basements are not used for storage of flammable
+          materials or for pathological or other laboratories,
+          particularly those involving chemicals.
+        evidence_required:
+          - Basement usage plans
+          - Storage inventory
+          - Laboratory location records
+          - Site inspection photographs
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-03-02
+        requirement: >
+          Verify that laboratory rooms do not exceed the specified
+          100 m2 area limit unless the required 120-minute fire separation
+          is provided where additional space is required.
+        evidence_required:
+          - Laboratory floor area measurements
+          - Fire separation specifications
+          - Approved laboratory layout
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+      - item_id: HOSP-03-03
+        requirement: >
+          Verify that flammable liquid storage in laboratories or other
+          areas does not exceed the specified limit of 3 litres for every
+          10 m2 of area.
+        evidence_required:
+          - Chemical inventory
+          - Storage area measurements
+          - Chemical storage inspection records
+        source_reference: NBC Part 4, hospital-specific provisions under 6.3
+
+  - section_id: HOSP-04
+    section_name: Fire Detection and Alarm Systems
+    priority: Critical
+    inspection_items:
+      - item_id: HOSP-04-01
+        requirement: >
+          Verify that fire detection and alarm provisions are appropriate
+          for the hospital occupancy and the applicable requirements
+          of NBC Part 4, Table 7 and Clause 4.9.
+        evidence_required:
+          - Approved fire alarm layout
+          - Detector and alarm device inventory
+          - Commissioning and testing records
+        source_reference:
+          - NBC Part 4, Clause 4.9
+          - NBC Part 4, Table 7
+
+      - item_id: HOSP-04-02
+        requirement: >
+          Inspect the integration of fire alarm systems with relevant
+          life safety systems, including smoke management, air handling,
+          fire doors, and monitoring of firefighting installations,
+          where applicable to the building.
+        evidence_required:
+          - Cause-and-effect matrix
+          - Integrated system testing records
+          - Fire alarm panel records
+        source_reference: NBC Part 4, Clause 4.9
+
+      - item_id: HOSP-04-03
+        requirement: >
+          Verify that voice evacuation arrangements are provided where
+          required and use the applicable language and alarm integration
+          provisions.
+        evidence_required:
+          - Voice evacuation system specifications
+          - Recorded announcement samples
+          - Integrated testing records
+        source_reference: NBC Part 4, Clause 4.9
+
+      - item_id: HOSP-04-04
+        requirement: >
+          Check whether visual warning arrangements are required for
+          relevant locations and occupants with hearing impairment.
+        evidence_required:
+          - Alarm layout
+          - Visual warning device inventory
+          - Accessibility assessment
+        source_reference: NBC Part 4, Clause 4.9
+
+  - section_id: HOSP-05
+    section_name: Firefighting Installations
+    priority: Critical
+    inspection_items:
+      - item_id: HOSP-05-01
+        requirement: >
+          Verify the required firefighting installations against
+          occupancy, building height, and NBC Part 4, Table 7.
+        evidence_required:
+          - Approved fire protection drawings
+          - Firefighting installation schedule
+          - Applicable Table 7 assessment
+        source_reference:
+          - NBC Part 4, Clause 5.1.1
+          - NBC Part 4, Table 7
+
+      - item_id: HOSP-05-02
+        requirement: >
+          Inspect applicable fire extinguishers, hose reels, hydrants,
+          wet risers, down-comers, sprinklers, and other installed
+          firefighting systems for serviceability.
+        evidence_required:
+          - Equipment inventory
+          - Inspection and maintenance records
+          - Site inspection photographs
+        source_reference: NBC Part 4, Clause 5.1
+
+      - item_id: HOSP-05-03
+        requirement: >
+          Verify that fixed firefighting installations are maintained
+          periodically and that relevant valves are kept in their
+          intended open position with appropriate supervisory or
+          security arrangements.
+        evidence_required:
+          - Maintenance logs
+          - Valve inspection records
+          - Supervisory switch test records
+        source_reference: NBC Part 4, Clause 5.1
+
+      - item_id: HOSP-05-04
+        requirement: >
+          Verify that fire water storage and pump arrangements meet
+          the requirements applicable to the building.
+        evidence_required:
+          - Fire water storage details
+          - Pump specifications
+          - Pump test and maintenance records
+          - Approved fire protection drawings
+        source_reference:
+          - NBC Part 4, Clause 5.1
+          - NBC Part 4, Table 7
+
+  - section_id: HOSP-06
+    section_name: Fire Orders, Training, and Emergency Preparedness
+    priority: High
+    inspection_items:
+      - item_id: HOSP-06-01
+        requirement: >
+          Verify that fire notices and emergency orders are prepared
+          and displayed at prominent locations.
+        evidence_required:
+          - Displayed fire notices
+          - Emergency response plan
+          - Site inspection photographs
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: HOSP-06-02
+        requirement: >
+          Verify that hospital occupants and relevant staff receive
+          appropriate emergency training and are familiar with their
+          responsibilities during a fire.
+        evidence_required:
+          - Staff training records
+          - Fire drill reports
+          - Emergency role assignments
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: HOSP-06-03
+        requirement: >
+          Check that emergency procedures address patients requiring
+          assistance, movement between compartments, and coordination
+          among clinical and emergency response staff.
+        evidence_required:
+          - Patient evacuation procedures
+          - Staff duty allocation
+          - Drill observations
+        assessment_note: >
+          This is an operational inspection item supporting the hospital's
+          evacuation strategy.
+
+  - section_id: HOSP-07
+    section_name: Fire Command and System Coordination
+    priority: High
+    inspection_items:
+      - item_id: HOSP-07-01
+        requirement: >
+          Where a Fire Command Centre is applicable, verify that relevant
+          fire alarm, communication, monitoring, and emergency response
+          arrangements are available and functional.
+        evidence_required:
+          - Fire Command Centre layout
+          - Equipment inventory
+          - System integration test records
+        source_reference: NBC Part 4, Clause 3.4.12
+        applicability_note: >
+          Confirm applicability based on the building's characteristics
+          and relevant approval requirements.
+
+  - section_id: HOSP-08
+    section_name: Records and Evidence
+    priority: Medium
+    inspection_items:
+      - item_id: HOSP-08-01
+        requirement: >
+          Review available fire system commissioning, maintenance,
+          inspection, and testing documentation.
+        evidence_required:
+          - Commissioning certificates
+          - Maintenance records
+          - Inspection reports
+          - Equipment test reports
+
+      - item_id: HOSP-08-02
+        requirement: >
+          Review the approved building plans and compare them with
+          the actual fire safety arrangements observed during inspection.
+        evidence_required:
+          - Approved building plans
+          - Fire protection drawings
+          - Site inspection records
+
+assessment_output:
+  required_fields:
+    - item_id
+    - assessment_status
+    - observation
+    - evidence_reference
+    - identified_risk
+    - recommended_action
+    - reviewer
+    - assessment_date
+
+  rules:
+    - >
+      Every checklist item must be assessed against the actual building
+      condition and applicable requirement.
+    - >
+      Missing documentation must be recorded as Not Verified unless
+      the physical inspection independently establishes the condition.
+    - >
+      Not Applicable must include a recorded reason.
+    - >
+      A Non-Compliant status must identify the specific requirement
+      and supporting observation.
+    - >
+      Do not declare overall legal compliance based only on this checklist.
+
+limitations:
+  - >
+    This checklist is a structured inspection aid and is not a substitute
+    for the complete NBC, applicable Maharashtra legislation, rules,
+    local fire authority requirements, or approved building plans.
+  - >
+    Verify the current applicability of each requirement before making
+    a compliance determination.
+  - >
+    Requirements may vary with building height, occupancy subdivision,
+    design, and applicable local approvals.
+  - >
+    The checklist does not replace inspection by qualified fire safety
+    professionals or the competent authority.
+
+source_documents:
+  - name: National Building Code of India 2016, Part 4
+    relevant_references:
+      - Clause 4.5.2
+      - Clause 4.9
+      - Clause 4.11
+      - Clause 5.1
+      - Table 7
+      - Hospital-specific provisions under Clause 6.3
+  - name: Maharashtra Fire Prevention and Life Safety Measures Act, 2006
+    usage: Applicable statutory framework
+  - name: Maharashtra Fire Prevention and Life Safety Measures Rules, 2009
+    usage: Applicable procedural and compliance framework
+
+source_note: >
+  The checklist is based primarily on the uploaded NBC 2016 Part 4
+  material. The Maharashtra Act and Rules provide the applicable
+  state framework. Individual checklist items must be verified against
+  the complete current provisions and local approval conditions.

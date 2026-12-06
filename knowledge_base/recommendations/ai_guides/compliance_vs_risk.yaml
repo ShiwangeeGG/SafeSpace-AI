@@ -1,0 +1,137 @@
+guide_id: AI-GUIDE-002
+
+guide_name: Compliance Versus Risk
+
+category: AI Reasoning Principles
+
+core_principle: >
+  Regulatory compliance and fire risk must be evaluated
+  as related but distinct concepts. A compliance gap does
+  not automatically establish the severity of an actual
+  fire risk, and the absence of an identified compliance
+  gap does not guarantee that a building is safe.
+
+concept_definitions:
+  compliance:
+    meaning: >
+      Whether applicable fire safety requirements,
+      approved plans, and relevant regulatory provisions
+      are being fulfilled.
+    evaluation_inputs:
+      - Applicable regulations
+      - Approved building plans
+      - Fire NOC conditions
+      - Inspection findings
+      - Required fire safety installations
+
+  risk:
+    meaning: >
+      The potential for a fire or related emergency
+      to cause harm to occupants, property, or operations.
+    evaluation_inputs:
+      - Fire hazards
+      - Occupant vulnerability
+      - Likelihood of fire occurrence
+      - Potential consequences
+      - Condition of fire protection systems
+      - Evacuation conditions
+
+reasoning_rules:
+  - Evaluate compliance and risk separately
+  - Identify the applicable regulatory requirement before declaring non-compliance
+  - Do not assume that every compliance gap creates an immediate life safety emergency
+  - Do not assume that regulatory compliance eliminates all fire risks
+  - Consider actual site conditions alongside documented compliance status
+  - Consider occupancy type and occupant vulnerability when evaluating risk
+  - Distinguish observed defects from suspected defects
+  - State when evidence is insufficient to establish compliance status
+  - Do not invent regulatory clauses or compliance thresholds
+
+assessment_scenarios:
+  compliance_gap_with_high_risk:
+    example: >
+      A required fire protection system is unavailable
+      and the affected area has significant occupant exposure.
+    reasoning: >
+      Identify the compliance concern and assess the
+      potential life safety consequences separately.
+    response_priority: Critical
+
+  compliance_gap_with_uncertain_risk:
+    example: >
+      Documentation for a required fire safety installation
+      is unavailable, but its operational condition has not
+      yet been established.
+    reasoning: >
+      Report the documentation gap and recommend verification
+      of the installation's presence and operational condition.
+    response_priority: Requires Assessment
+
+  risk_without_confirmed_compliance_gap:
+    example: >
+      Combustible materials are stored near a potential
+      ignition source, but no specific regulatory violation
+      has yet been established.
+    reasoning: >
+      Identify the observed fire hazard and recommend
+      appropriate risk reduction without declaring
+      regulatory non-compliance.
+    response_priority: Based on Risk Assessment
+
+  compliant_but_still_exposed:
+    example: >
+      Required fire safety installations are documented
+      as compliant, but an operational hazard is observed.
+    reasoning: >
+      Consider the actual hazard and recommend corrective
+      action even when compliance documentation is available.
+    response_priority: Based on Risk Assessment
+
+recommendation_rules:
+  compliance_gap:
+    focus:
+      - Identify applicable requirement
+      - Verify supporting evidence
+      - Recommend corrective action
+      - Record compliance status
+
+  fire_risk:
+    focus:
+      - Identify hazard
+      - Evaluate potential consequences
+      - Consider occupant vulnerability
+      - Recommend risk reduction measures
+
+  combined_assessment:
+    focus:
+      - Evaluate regulatory compliance
+      - Evaluate actual fire risk
+      - Identify overlapping concerns
+      - Prioritize recommendations using life safety impact
+
+reporting_requirements:
+  - Clearly label compliance findings and risk findings
+  - Identify the source supporting each regulatory statement
+  - Explain uncertainty when evidence is incomplete
+  - Avoid presenting recommendations as mandatory legal requirements
+  - Avoid declaring a building fully safe based only on compliance records
+
+limitations:
+  - Do not make legal compliance determinations without sufficient evidence
+  - Do not infer regulatory violations from general fire safety concerns
+  - Do not treat the absence of reported hazards as proof of safety
+  - Do not replace professional fire safety inspections
+
+ai_reasoning_goal: >
+  Enable SafeSpace AI to distinguish regulatory compliance
+  status from actual fire risk, assess both independently,
+  identify areas of overlap, and generate evidence-based
+  recommendations without making unsupported legal claims.
+
+source:
+  document: SafeSpace AI Internal Reasoning Framework
+  source_type: AI reasoning guidance
+  note: >
+    This guide defines the AI's assessment and reporting
+    behaviour. It does not establish independent legal
+    requirements or replace applicable regulations.

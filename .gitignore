@@ -37,3 +37,6 @@ secrets/
 
 # Source PDFs (kept locally, not tracked by Git)
 data/source_pdfs/
+
+# Local knowledge-base backup
+knowledge_base_backup/

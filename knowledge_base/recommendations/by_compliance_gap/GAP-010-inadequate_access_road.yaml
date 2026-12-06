@@ -1,0 +1,153 @@
+gap_id: GAP-010
+
+gap_name: Inadequate Fire Tender Access Road
+
+category: Fire Brigade Accessibility and External Fire Safety
+
+affected_occupancies:
+  - Residential
+  - Hospital
+  - Assembly
+  - Mercantile
+  - Educational
+  - Business
+  - Industrial
+  - Storage
+  - Hazardous
+  - Mixed Occupancy
+
+risk_level: Critical
+
+compliance_issue: >
+  Fire tender access roads, entrance gates, approach routes,
+  ramps, or designated fire appliance movement areas are
+  obstructed, inadequately sized, poorly designed, or unable
+  to support the movement and operational loading of
+  firefighting vehicles.
+
+why_it_is_dangerous:
+  - Fire engines may be unable to reach the building
+  - Delayed access can increase emergency response time
+  - Inadequate turning space may prevent firefighting vehicles from manoeuvring
+  - Insufficient structural load capacity may make access ramps or podiums unsafe
+  - Slippery or excessively steep ramps may prevent fire appliances from reaching required levels
+  - Obstructions may restrict access to important building elevations and firefighting locations
+
+related_regulations:
+  - NBC Part 4 Section 3.4.4 - General Building Requirements
+  - NBC Part 4 Section 3.4.4.1 - Maximum Height of Buildings
+  - Mumbai Fire Brigade CFO Guidelines - Access
+  - Mumbai Fire Brigade CFO Guidelines - Access Ramp
+  - Mumbai Fire Brigade CFO Guidelines - Courtyards
+
+related_risk_patterns:
+  - evacuation_failures
+  - maintenance_failures
+
+immediate_actions:
+  - Remove movable obstructions blocking designated fire tender access routes
+  - Ensure entrance gates and access paths are available for emergency vehicle movement
+  - Identify blocked or inaccessible fire appliance routes
+  - Report damaged or visibly unsafe access ramps and surfaces
+  - Ensure designated firefighting courtyards and access areas are not used for unauthorised storage or parking
+
+short_term_actions:
+  - Inspect the approach road and designated fire tender access routes
+  - Verify entrance gate width and overhead clearance against approved plans and applicable authority requirements
+  - Assess turning areas and vehicle manoeuvring space
+  - Inspect access ramps for width, gradient, surface condition, and structural suitability
+  - Verify that ramps and podium slabs are designed for the applicable fire appliance loads
+  - Check for adequate anti-crash barriers and anti-skid ramp surfaces where required
+  - Verify that courtyards and open spaces remain accessible and unobstructed
+  - Review access arrangements for fire appliances against approved building and fire NOC plans
+
+long_term_actions:
+  - Upgrade access roads and entrance arrangements to meet applicable fire authority requirements
+  - Redesign inadequate ramps and turning areas where necessary
+  - Obtain structural assessment of ramps, podiums, and access surfaces where fire appliance loading is required
+  - Provide suitable anti-skid surfaces and protective barriers on access ramps
+  - Maintain designated fire tender routes and courtyards free from permanent obstructions
+  - Establish routine inspections to identify encroachments, parking violations, and access restrictions
+  - Coordinate access improvements with the building management, structural consultant, and local fire authority
+
+access_inspection_parameters:
+  - Approach Road Accessibility
+  - Entrance Gate Width
+  - Overhead Clearance
+  - Turning Circle Radius
+  - Ramp Width
+  - Ramp Gradient
+  - Structural Load Bearing Capacity
+  - Anti-Crash Barriers
+  - Anti-Skid Surface
+  - Podium Vehicle Manoeuvring Space
+  - Courtyard Accessibility
+  - Obstruction and Encroachment Checks
+
+mumbai_cfo_guideline_values:
+  entrance_gate:
+    minimum_width: "6.0 m"
+    overhead_clearance: "4.5 m"
+  podium_fire_appliance_ramp:
+    straight_ramp_minimum_width: "6.0 m"
+    minimum_turning_circle_radius: "14 m"
+    minimum_corner_width: "15 m"
+    preferred_gradient: "1:12"
+    gradient_reference: "1:10 to 1:12"
+  basement_access_ramp:
+    gradient: "Not steeper than 1:10"
+    access: "To remain unobstructed"
+  courtyard:
+    fire_engine_load_reference: "Up to 48 metric tonnes per vehicle"
+    requirement: "Paved suitably and kept unobstructed"
+  podium_and_ramp_loading:
+    heavy_appliance_reference: "52 tonne GVW vehicle cited in the guideline"
+    requirement: >
+      Structural capacity should be assessed for the applicable
+      fire appliance operating loads and relevant combined loading.
+
+priority_level: Critical
+
+retrieval_keywords:
+  - inadequate fire tender access
+  - blocked fire tender road
+  - fire engine access obstruction
+  - inadequate approach road
+  - insufficient entrance gate width
+  - inadequate overhead clearance
+  - insufficient turning radius
+  - narrow fire access ramp
+  - steep fire tender ramp
+  - inadequate ramp load capacity
+  - inaccessible firefighting courtyard
+  - blocked fire appliance movement
+  - podium fire tender access
+  - fire brigade vehicle access
+
+source:
+  document: National Building Code of India 2016 Part 4
+  references:
+    - Section 3.4.4.1 - Building height in relation to street width and firefighting access considerations
+    - Section 3.4.4.3 - Open space around buildings
+
+  additional_source:
+    document: Mumbai Fire Brigade CFO Guidelines
+    references:
+      - Section 1 - Access
+      - Section 2 - Access Ramp
+      - Section 3 - Courtyards
+    source_type: Local fire authority guideline
+
+  source_type: Technical code and local fire authority guideline
+
+  note: >
+    The numerical values under mumbai_cfo_guideline_values
+    are reproduced as references from the uploaded Mumbai
+    Fire Brigade CFO guidelines. They are not universal
+    NBC requirements. Apply them in the relevant approval
+    and jurisdictional context. Actual access requirements
+    must be checked against approved plans, fire NOC
+    conditions, vehicle characteristics, and applicable
+    local authority provisions.
+
+  recommendation_source: SafeSpace AI Recommendation Layer

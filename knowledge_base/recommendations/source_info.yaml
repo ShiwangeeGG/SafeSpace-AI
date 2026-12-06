@@ -1,0 +1,58 @@
+source_metadata:
+  folder: recommendations
+  knowledge_domain: fire_safety_recommendation_engine
+
+  description: >
+    Central recommendation knowledge base containing guidance for
+    addressing fire-safety compliance gaps, occupancy-specific hazards,
+    system deficiencies, and risk conditions.
+
+  subfolders:
+    - ai_guides
+    - by_compliance_gap
+    - by_occupancy
+    - by_risk
+    - by_system
+
+  core_recommendation_categories:
+    compliance_gaps:
+      description: >
+        Corrective actions for identified fire-safety deficiencies.
+
+    occupancy_based:
+      description: >
+        Recommendations tailored to the building's occupancy type.
+
+    risk_based:
+      description: >
+        Recommendations based on identified fire and life-safety risks.
+
+    system_based:
+      description: >
+        Recommendations concerning fire protection and life-safety systems.
+
+    ai_guides:
+      description: >
+        Internal guidance for generating, prioritizing, and evaluating
+        recommendations.
+
+  recommendation_principles:
+    - Prioritize protection of human life.
+    - Address immediate and critical hazards first.
+    - Separate legal compliance requirements from risk-reduction suggestions.
+    - Consider occupancy, building height, and actual site conditions.
+    - Provide actionable corrective measures.
+    - Explain the reasoning behind each recommendation.
+
+  source_handling:
+    - Verify regulatory references against the original source documents.
+    - Preserve jurisdiction-specific applicability.
+    - Do not present general recommendations as mandatory legal requirements.
+    - Do not invent regulatory clauses or technical thresholds.
+    - Flag insufficient information rather than making unsupported assumptions.
+
+  limitations:
+    - Recommendations are decision-support guidance.
+    - They do not replace professional fire-safety inspections.
+    - Final compliance decisions depend on applicable regulations,
+      approved building plans, site conditions, and authority requirements.

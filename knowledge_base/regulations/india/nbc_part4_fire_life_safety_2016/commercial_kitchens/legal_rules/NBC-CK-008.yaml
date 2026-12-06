@@ -1,0 +1,46 @@
+
+rule_id: NBC-CK-008
+
+title: Fire Suppression Protection for Grease Extraction Systems
+
+category: Fire Suppression
+
+applies_to:
+  - Commercial Kitchens
+  - Kitchen Exhaust Systems
+  - Grease Removal Devices
+  - Hood Exhaust Systems
+
+requirement: >
+  Fire-suppression equipment shall be provided for the protection
+  of grease removal devices, hood exhaust plenums, and exhaust
+  duct systems.
+
+compliance_check:
+  - Verify that grease removal devices are protected by fire-suppression equipment.
+  - Verify that hood exhaust plenums are protected.
+  - Verify that exhaust duct systems are protected.
+  - Inspect the installed suppression arrangements and their coverage.
+
+evidence_required:
+  - Fire suppression system layout
+  - Equipment protection details
+  - Installation and commissioning records
+  - Site inspection report
+
+risk_if_non_compliant:
+  - Fire may spread through grease extraction components.
+  - Fire may propagate beyond the kitchen into other building areas.
+  - Grease accumulation in exhaust systems may increase fire severity.
+
+source_document:
+  name: National Building Code of India 2016
+  part: Part 4 - Fire and Life Safety
+  annex: G - Commercial Kitchens
+  clause: G-5.1(c)
+  page: 92
+
+notes:
+  - This rule concerns protection of grease extraction components.
+  - It is distinct from the general kitchen suppression requirement in NBC-CK-007.
+  - It is distinct from the automatic fuel and electrical shutdown requirement in NBC-CK-009.

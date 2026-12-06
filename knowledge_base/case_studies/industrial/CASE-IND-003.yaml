@@ -5,9 +5,9 @@ incident_name: Bhiwandi Warehouse Fire
 incident_date: 2020
 
 location:
-city: Bhiwandi
-state: Maharashtra
-country: India
+  city: Bhiwandi
+  state: Maharashtra
+  country: India
 
 occupancy_type: Storage
 
@@ -27,10 +27,10 @@ fatalities: Low
 injuries: Multiple
 
 summary: >
-A large warehouse fire resulted in extensive property
-damage. The incident demonstrated the importance of
-storage management, compartmentation, and early fire
-detection in large storage occupancies.
+  A large warehouse fire resulted in extensive property
+  damage. The incident demonstrated the importance of
+  storage management, compartmentation, and early fire
+  detection in large storage occupancies.
 
 root_causes:
 

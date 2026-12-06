@@ -5,9 +5,9 @@ incident_name: Kumbakonam School Fire
 incident_date: 2004-07-16
 
 location:
-city: Kumbakonam
-state: Tamil Nadu
-country: India
+  city: Kumbakonam
+  state: Tamil Nadu
+  country: India
 
 occupancy_type: Educational
 
@@ -26,11 +26,11 @@ fatalities: 94
 injuries: 18
 
 summary: >
-A fire started in a school kitchen and rapidly spread
-to classrooms through highly combustible thatched
-roofing. Young students became trapped inside
-overcrowded classrooms, resulting in one of India's
-deadliest school fire disasters.
+  A fire started in a school kitchen and rapidly spread
+  to classrooms through highly combustible thatched
+  roofing. Young students became trapped inside
+  overcrowded classrooms, resulting in one of India's
+  deadliest school fire disasters.
 
 root_causes:
 
