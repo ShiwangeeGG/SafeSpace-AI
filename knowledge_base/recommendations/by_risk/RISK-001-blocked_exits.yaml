@@ -7,8 +7,8 @@ category: Means of Escape
 risk_level: Critical
 
 risk_description: >
-Exit routes, staircases, doors, or escape
-pathways are obstructed, locked, or inaccessible.
+  Exit routes, staircases, doors, or escape
+  pathways are obstructed, locked, or inaccessible.
 
 why_it_is_dangerous:
 
@@ -67,4 +67,4 @@ retrieval_keywords:
 - obstructed escape route
 
 source:
-document: Risk Patterns Layer
+  document: Risk Patterns Layer

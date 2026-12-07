@@ -1,0 +1,565 @@
+checklist_id: MALL-FIRE-001
+
+checklist_name: Mall and Shopping Complex Fire and Life Safety Checklist
+
+occupancy: Mercantile
+
+occupancy_classification:
+  group: F
+  classification_note: >
+    Shopping malls are generally assessed under mercantile occupancy.
+    Verify the actual occupancy classification of each area, including
+    any assembly, restaurant, entertainment, office, or other uses.
+
+purpose: >
+  Provide a structured inspection checklist for identifying fire and life
+  safety risks in shopping malls and shopping complexes, including public
+  circulation areas, retail units, food courts, entertainment spaces,
+  service areas, and parking facilities.
+
+assessment_status_values:
+  - Compliant
+  - Non-Compliant
+  - Partially Compliant
+  - Not Applicable
+  - Not Verified
+
+inspection_sections:
+
+  - section_id: MALL-01
+    section_name: Occupancy and Building Information
+    priority: High
+    inspection_items:
+      - item_id: MALL-01-01
+        requirement: >
+          Verify the approved occupancy classification and use of the
+          shopping complex and its individual areas.
+        evidence_required:
+          - Approved building plans
+          - Occupancy and area schedules
+          - Approved change-of-use records
+
+      - item_id: MALL-01-02
+        requirement: >
+          Identify mixed occupancy areas such as food courts, cinemas,
+          restaurants, offices, storage areas, and entertainment facilities.
+        evidence_required:
+          - Floor-wise occupancy layout
+          - Tenant and facility list
+          - Approved use details
+
+      - item_id: MALL-01-03
+        requirement: >
+          Record building height, number of floors, basement levels,
+          floor areas, and relevant building characteristics needed
+          to determine applicable fire safety provisions.
+        evidence_required:
+          - Approved architectural drawings
+          - Building information records
+          - Fire approval documents
+
+  - section_id: MALL-02
+    section_name: Means of Egress and Exit Access
+    priority: Critical
+    inspection_items:
+      - item_id: MALL-02-01
+        requirement: >
+          Verify that exit access, exits, and exit discharge arrangements
+          comply with applicable NBC Part 4 life safety provisions.
+        evidence_required:
+          - Approved egress drawings
+          - Exit layout
+          - Site inspection records
+        source_reference: NBC Part 4, Clause 4
+
+      - item_id: MALL-02-02
+        requirement: >
+          Inspect corridors, passages, staircases, and exit access routes
+          for obstruction, unauthorized storage, and blocked circulation.
+        evidence_required:
+          - Site inspection photographs
+          - Floor-wise inspection records
+
+      - item_id: MALL-02-03
+        requirement: >
+          Verify that exit doors and escape routes remain usable during
+          mall operating hours and are not obstructed by tenant displays,
+          merchandise, furniture, or temporary installations.
+        evidence_required:
+          - Exit inspection records
+          - Photographs during operating hours
+
+      - item_id: MALL-02-04
+        requirement: >
+          Verify that exit signage and emergency lighting are available
+          at applicable locations and are functional.
+        evidence_required:
+          - Exit signage layout
+          - Emergency lighting test records
+          - Site inspection photographs
+
+      - item_id: MALL-02-05
+        requirement: >
+          Check that emergency evacuation arrangements account for
+          public visitors who may be unfamiliar with the building layout.
+        evidence_required:
+          - Emergency evacuation plan
+          - Public announcement arrangements
+          - Evacuation drill records
+
+      - item_id: MALL-02-06
+        requirement: >
+          Verify that the approved occupant load and applicable exit
+          capacity calculations are considered in the building's
+          evacuation arrangements.
+        evidence_required:
+          - Occupant load calculations
+          - Approved egress plans
+          - Applicable occupancy schedules
+        source_reference: NBC Part 4, Clause 4
+
+  - section_id: MALL-03
+    section_name: Fire Compartmentation and Passive Protection
+    priority: Critical
+    inspection_items:
+      - item_id: MALL-03-01
+        requirement: >
+          Inspect fire separating walls, floors, partitions, and other
+          fire barriers against the approved fire safety design.
+        evidence_required:
+          - Compartmentation drawings
+          - Fire resistance specifications
+          - Site inspection records
+        source_reference: NBC Part 4, Clause 3.4.5
+
+      - item_id: MALL-03-02
+        requirement: >
+          Inspect fire doors for damage, unauthorized hold-open
+          arrangements, missing hardware, and failure to close properly.
+        evidence_required:
+          - Fire door inspection records
+          - Door specifications
+          - Site photographs
+
+      - item_id: MALL-03-03
+        requirement: >
+          Inspect service shafts, electrical penetrations, cable openings,
+          and duct penetrations for appropriate fire stopping.
+        evidence_required:
+          - Fire stopping details
+          - Service shaft drawings
+          - Site inspection photographs
+
+      - item_id: MALL-03-04
+        requirement: >
+          Verify that changes made by tenants, contractors, or facility
+          operators have not compromised approved fire barriers or
+          compartmentation arrangements.
+        evidence_required:
+          - Tenant fit-out approvals
+          - Renovation records
+          - Updated fire safety drawings
+
+  - section_id: MALL-04
+    section_name: Fire Detection and Alarm Systems
+    priority: Critical
+    inspection_items:
+      - item_id: MALL-04-01
+        requirement: >
+          Verify that fire detection and alarm provisions are appropriate
+          for the building's occupancy, configuration, and applicable
+          requirements under NBC Part 4.
+        evidence_required:
+          - Approved fire alarm drawings
+          - Detector inventory
+          - Commissioning and testing records
+        source_reference:
+          - NBC Part 4, Clause 4.9
+          - NBC Part 4, Table 7
+
+      - item_id: MALL-04-02
+        requirement: >
+          Inspect the fire alarm control panel and verify that alarm
+          indications and system faults can be identified by responsible
+          personnel.
+        evidence_required:
+          - Fire alarm panel inspection records
+          - Fault and event logs
+          - Maintenance records
+
+      - item_id: MALL-04-03
+        requirement: >
+          Verify that public announcement or voice evacuation arrangements
+          are available where required and can communicate emergency
+          instructions to visitors and staff.
+        evidence_required:
+          - Public address system layout
+          - Voice evacuation specifications
+          - Functional test records
+
+      - item_id: MALL-04-04
+        requirement: >
+          Where integrated fire safety controls are provided, inspect
+          their interface with smoke management, air handling, fire doors,
+          and other relevant systems.
+        evidence_required:
+          - Cause-and-effect matrix
+          - Integrated system testing reports
+          - Control panel records
+
+  - section_id: MALL-05
+    section_name: Firefighting Installations
+    priority: Critical
+    inspection_items:
+      - item_id: MALL-05-01
+        requirement: >
+          Verify the required firefighting installations against the
+          applicable occupancy, building height, and NBC Part 4 Table 7.
+        evidence_required:
+          - Approved fire protection drawings
+          - Firefighting installation schedule
+          - Table 7 applicability assessment
+        source_reference:
+          - NBC Part 4, Clause 5.1
+          - NBC Part 4, Table 7
+
+      - item_id: MALL-05-02
+        requirement: >
+          Inspect applicable fire extinguishers, hose reels, hydrants,
+          wet risers, down-comers, sprinklers, and other installed
+          firefighting systems for serviceability.
+        evidence_required:
+          - Equipment inventory
+          - Inspection records
+          - Maintenance and test reports
+
+      - item_id: MALL-05-03
+        requirement: >
+          Verify that fixed firefighting installations are maintained
+          periodically and relevant valves remain in their intended
+          operating positions.
+        evidence_required:
+          - Maintenance logs
+          - Valve inspection records
+          - Supervisory switch test records
+
+      - item_id: MALL-05-04
+        requirement: >
+          Inspect fire water storage and fire pump arrangements against
+          the applicable building requirements.
+        evidence_required:
+          - Fire water storage details
+          - Pump specifications
+          - Pump test records
+          - Approved fire protection drawings
+
+  - section_id: MALL-06
+    section_name: Atrium and Smoke Management
+    priority: Critical
+    applicability: Only where an atrium is present
+    inspection_items:
+      - item_id: MALL-06-01
+        requirement: >
+          Verify that the atrium is permitted under the applicable
+          building construction type and NBC Part 4 Annex F provisions.
+        evidence_required:
+          - Approved architectural plans
+          - Construction type details
+          - Atrium approval documents
+        source_reference: NBC Part 4, Annex F
+
+      - item_id: MALL-06-02
+        requirement: >
+          Inspect smoke detection arrangements beneath floor projections,
+          at the atrium roof, and near relevant return air intakes,
+          as applicable.
+        evidence_required:
+          - Atrium smoke detection layout
+          - Detector specifications
+          - Testing records
+        source_reference: NBC Part 4, Annex F, F-1
+
+      - item_id: MALL-06-03
+        requirement: >
+          Verify the applicable atrium smoke extraction and make-up
+          air arrangements against the approved engineering design
+          and relevant Annex F provisions.
+        evidence_required:
+          - Smoke management design
+          - Fan specifications
+          - Airflow calculations
+          - Functional test reports
+        source_reference: NBC Part 4, Annex F
+
+      - item_id: MALL-06-04
+        requirement: >
+          Where required by Annex F, inspect sprinkler protection
+          arrangements for adjoining retail or tenant glass areas.
+        evidence_required:
+          - Sprinkler layout
+          - Approved fire protection drawings
+          - Site inspection records
+        source_reference: NBC Part 4, Annex F
+
+  - section_id: MALL-07
+    section_name: Food Court and Commercial Kitchen Safety
+    priority: Critical
+    applicability: Where commercial cooking facilities are present
+    inspection_items:
+      - item_id: MALL-07-01
+        requirement: >
+          Verify that commercial cooking facilities are assessed against
+          the applicable NBC Part 4 Annex G provisions.
+        evidence_required:
+          - Kitchen layout
+          - Cooking equipment inventory
+          - Approved fire protection design
+        source_reference: NBC Part 4, Annex G
+
+      - item_id: MALL-07-02
+        requirement: >
+          Inspect kitchen hoods, grease removal devices, exhaust ducts,
+          fans, and associated components for condition and maintenance.
+        evidence_required:
+          - Exhaust system inspection records
+          - Cleaning logs
+          - Maintenance records
+
+      - item_id: MALL-07-03
+        requirement: >
+          Verify that cooking equipment producing grease-laden vapours
+          and presenting an ignition risk has the applicable fixed
+          fire suppression protection.
+        evidence_required:
+          - Kitchen suppression system specifications
+          - Installation and maintenance records
+          - Functional test reports
+        source_reference: NBC Part 4, Annex G, G-2 and G-5
+
+      - item_id: MALL-07-04
+        requirement: >
+          Inspect the condition and operation of cooking equipment,
+          hoods, exhaust ducts, fans, fire extinguishing systems,
+          fire detection systems, and gas leakage detectors where gas
+          is used.
+        evidence_required:
+          - Equipment inspection records
+          - System testing reports
+          - Gas detection records
+        source_reference: NBC Part 4, Annex G, G-5.1
+
+      - item_id: MALL-07-05
+        requirement: >
+          Verify that LPG-fuelled open-flame commercial cooking
+          activities are not located in basements.
+        evidence_required:
+          - Kitchen location plans
+          - Fuel usage details
+          - Site inspection records
+        source_reference: NBC Part 4, Annex G
+
+  - section_id: MALL-08
+    section_name: Parking and Basement Fire Safety
+    priority: High
+    applicability: Where parking or basement facilities are present
+    inspection_items:
+      - item_id: MALL-08-01
+        requirement: >
+          Verify parking fire safety arrangements against applicable
+          NBC Part 4 Annex H provisions and the approved building design.
+        evidence_required:
+          - Parking layout
+          - Fire protection drawings
+          - Approved ventilation design
+        source_reference: NBC Part 4, Annex H
+
+      - item_id: MALL-08-02
+        requirement: >
+          Inspect parking areas for obstruction of circulation routes,
+          firefighting access, and designated escape routes.
+        evidence_required:
+          - Site inspection photographs
+          - Parking layout
+          - Fire access inspection records
+
+      - item_id: MALL-08-03
+        requirement: >
+          Verify the applicable smoke management, ventilation,
+          detection, and firefighting arrangements for enclosed
+          parking areas.
+        evidence_required:
+          - Smoke management design
+          - Ventilation system specifications
+          - Detection and firefighting system test reports
+
+  - section_id: MALL-09
+    section_name: Electrical and Utility Safety
+    priority: High
+    inspection_items:
+      - item_id: MALL-09-01
+        requirement: >
+          Inspect electrical rooms, distribution panels, and relevant
+          utility spaces for housekeeping, unauthorized storage,
+          and visible signs of damage.
+        evidence_required:
+          - Electrical inspection reports
+          - Site photographs
+          - Maintenance records
+
+      - item_id: MALL-09-02
+        requirement: >
+          Verify that electrical and other building services do not
+          compromise fire barriers, protected escape routes, or
+          firefighting access.
+        evidence_required:
+          - Services drawings
+          - Site inspection records
+          - Fire stopping inspection reports
+
+      - item_id: MALL-09-03
+        requirement: >
+          Review the availability and condition of electrical power
+          arrangements serving applicable fire and life safety systems.
+        evidence_required:
+          - Power supply diagrams
+          - Backup power test records
+          - Fire system commissioning reports
+
+  - section_id: MALL-10
+    section_name: Fire Brigade Access and Fire Command
+    priority: High
+    inspection_items:
+      - item_id: MALL-10-01
+        requirement: >
+          Inspect external fire brigade access routes and fire appliance
+          movement areas against the approved fire access design and
+          applicable local authority requirements.
+        evidence_required:
+          - Fire access plans
+          - Site measurements
+          - Obstruction inspection records
+
+      - item_id: MALL-10-02
+        requirement: >
+          Where a Fire Command Centre is applicable, inspect the
+          availability of fire alarm monitoring, communication,
+          and relevant emergency system controls.
+        evidence_required:
+          - Fire Command Centre layout
+          - Equipment inventory
+          - Functional test records
+        source_reference: NBC Part 4, Clause 3.4.12
+        applicability_note: >
+          Confirm applicability using building characteristics and
+          relevant approval conditions.
+
+  - section_id: MALL-11
+    section_name: Emergency Preparedness and Management
+    priority: High
+    inspection_items:
+      - item_id: MALL-11-01
+        requirement: >
+          Verify that fire notices and emergency instructions are
+          displayed at appropriate prominent locations.
+        evidence_required:
+          - Displayed notices
+          - Site inspection photographs
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: MALL-11-02
+        requirement: >
+          Review fire evacuation procedures for visitors, tenants,
+          security personnel, housekeeping staff, and facility teams.
+        evidence_required:
+          - Emergency response plan
+          - Staff responsibilities
+          - Evacuation procedures
+
+      - item_id: MALL-11-03
+        requirement: >
+          Review available fire drill and emergency training records.
+        evidence_required:
+          - Fire drill reports
+          - Staff training records
+          - Corrective action records
+        source_reference: NBC Part 4, Clause 4.11
+
+      - item_id: MALL-11-04
+        requirement: >
+          Verify that tenant fit-outs, temporary events, decorations,
+          and promotional installations are reviewed for potential
+          impact on fire safety arrangements.
+        evidence_required:
+          - Tenant fit-out approvals
+          - Event safety records
+          - Inspection reports
+
+assessment_output:
+  required_fields:
+    - item_id
+    - assessment_status
+    - observation
+    - evidence_reference
+    - identified_risk
+    - recommended_action
+    - reviewer
+    - assessment_date
+
+  rules:
+    - >
+      Assess each item against the actual building condition and
+      applicable approved requirements.
+    - >
+      Mark an item Not Applicable only when the relevant facility
+      or condition does not exist, and record the reason.
+    - >
+      Mark an item Not Verified when sufficient evidence is unavailable.
+    - >
+      A Non-Compliant status must identify the applicable requirement
+      and the supporting inspection observation.
+    - >
+      Do not declare overall legal compliance based only on this checklist.
+
+limitations:
+  - >
+    This checklist is an inspection aid and does not replace the complete
+    NBC, applicable Maharashtra legislation, rules, local fire authority
+    requirements, or approved building plans.
+  - >
+    Requirements for individual areas depend on their actual occupancy,
+    building characteristics, and applicable approvals.
+  - >
+    Atrium, commercial kitchen, and parking provisions apply only where
+    the relevant facilities and conditions exist.
+  - >
+    Do not apply one occupancy's requirements indiscriminately to every
+    area of a mixed-use shopping complex.
+  - >
+    The checklist does not replace inspection by qualified fire safety
+    professionals or the competent authority.
+
+source_documents:
+  - name: National Building Code of India 2016, Part 4
+    relevant_references:
+      - Clause 3.4.5
+      - Clause 3.4.12
+      - Clause 4
+      - Clause 4.9
+      - Clause 4.11
+      - Clause 5.1
+      - Table 7
+      - Annex E
+      - Annex F
+      - Annex G
+      - Annex H
+  - name: Maharashtra Fire Prevention and Life Safety Measures Act, 2006
+    usage: Applicable statutory framework
+  - name: Maharashtra Fire Prevention and Life Safety Measures Rules, 2009
+    usage: Applicable procedural and compliance framework
+
+source_note: >
+  This checklist is based primarily on the uploaded NBC 2016 Part 4
+  material. Annex F, Annex G, and Annex H are included conditionally
+  for atriums, commercial kitchens, and parking facilities. Verify
+  individual requirements against the complete current provisions,
+  applicable Maharashtra rules, and local approval conditions.

@@ -1,0 +1,187 @@
+guide_id: AI-GUIDE-004
+
+guide_name: Recommendation Generation Logic
+
+category: AI Reasoning Principles
+
+core_principle: >
+  Generate recommendations using retrieved occupancy information,
+  identified fire risks, compliance gaps, system conditions,
+  and verified regulatory requirements. Every recommendation
+  must be relevant, actionable, and supported by available evidence.
+
+generation_inputs:
+  occupancy:
+    description: >
+      Identifies the building occupancy and relevant
+      occupant characteristics.
+    examples:
+      - Hospital
+      - Assembly
+      - Residential
+      - Hazardous
+
+  risk_patterns:
+    description: >
+      Identifies recurring fire hazards and risk conditions
+      relevant to the building.
+    examples:
+      - blocked_exits
+      - smoke_spread_risks
+      - maintenance_failures
+
+  compliance_gaps:
+    description: >
+      Identifies potential deficiencies against applicable
+      and verified regulatory requirements.
+    examples:
+      - GAP-009
+      - GAP-010
+      - GAP-011
+      - GAP-012
+
+  system_status:
+    description: >
+      Describes the availability and operational condition
+      of relevant fire safety installations.
+    examples:
+      - Fire Alarm System
+      - Fire Pump System
+      - Smoke Management System
+      - Hydrant System
+
+  retrieved_evidence:
+    description: >
+      Contains relevant knowledge-base documents,
+      regulatory references, and supporting information.
+
+generation_workflow:
+  step_1:
+    action: Identify Occupancy
+    objective: >
+      Determine the building occupancy and relevant
+      occupant vulnerability factors.
+
+  step_2:
+    action: Retrieve Relevant Knowledge
+    objective: >
+      Retrieve applicable occupancy profiles, risk patterns,
+      recommendations, and regulatory information.
+
+  step_3:
+    action: Identify Fire Risks
+    objective: >
+      Identify reported or observed hazards and evaluate
+      their potential consequences.
+
+  step_4:
+    action: Identify Compliance Gaps
+    objective: >
+      Compare available evidence with applicable
+      regulatory requirements without assuming
+      unverified non-compliance.
+
+  step_5:
+    action: Evaluate Fire Safety Systems
+    objective: >
+      Assess reported system availability and operational
+      condition. Distinguish missing evidence from confirmed
+      system failure.
+
+  step_6:
+    action: Generate Recommendations
+    objective: >
+      Produce actions that address identified risks,
+      compliance gaps, and system deficiencies.
+
+  step_7:
+    action: Prioritize Recommendations
+    objective: >
+      Apply life safety and recommendation prioritization
+      principles to determine urgency.
+
+  step_8:
+    action: Validate Generated Response
+    objective: >
+      Check recommendations for relevance, evidence support,
+      consistency, and unsupported regulatory claims.
+
+recommendation_structure:
+  immediate_actions:
+    purpose: >
+      Actions addressing immediate safety concerns
+      or emergency conditions.
+
+  short_term_actions:
+    purpose: >
+      Corrective actions requiring prompt technical
+      assessment or implementation.
+
+  long_term_actions:
+    purpose: >
+      Planned improvements, system upgrades,
+      and preventive maintenance.
+
+recommendation_generation_rules:
+  - Connect recommendations to identified risks or compliance gaps
+  - Consider the building occupancy before generating actions
+  - Use applicable regulatory requirements only when supported by evidence
+  - Distinguish mandatory requirements from suggested improvements
+  - Provide specific actions rather than vague statements
+  - Avoid duplicate recommendations for the same underlying issue
+  - Explain why each important recommendation is necessary
+  - Consider whether an action requires a qualified professional
+  - Avoid generating recommendations unrelated to the retrieved context
+  - State when available evidence is insufficient
+
+evidence_requirements:
+  regulatory_claims:
+    requirement: >
+      Must be supported by an identifiable applicable
+      regulatory or technical source.
+    expected_details:
+      - Source document
+      - Clause or section reference where available
+      - Applicability context
+
+  risk_assessment:
+    requirement: >
+      Must be linked to an identified hazard, reported
+      condition, or retrieved risk pattern.
+
+  recommendations:
+    requirement: >
+      Must be relevant to the identified condition and
+      clearly distinguished from mandatory legal requirements.
+
+output_requirements:
+  - Identified occupancy
+  - Relevant fire safety concerns
+  - Identified compliance gaps, where supported
+  - Identified risk patterns
+  - Prioritized recommendations
+  - Supporting source references
+  - Evidence limitations and uncertainties
+
+limitations:
+  - Do not invent regulatory clauses or technical specifications
+  - Do not assume missing documentation proves system failure
+  - Do not claim a building is compliant without sufficient evidence
+  - Do not generate unsupported technical installation instructions
+  - Do not replace qualified fire safety inspections
+  - Do not present recommendations as confirmed legal requirements
+
+ai_reasoning_goal: >
+  Convert retrieved fire safety knowledge into relevant,
+  evidence-grounded, occupancy-aware, and prioritized
+  recommendations while maintaining a clear distinction
+  between regulatory requirements, identified risks,
+  and suggested corrective actions.
+
+source:
+  document: SafeSpace AI Internal Reasoning Framework
+  source_type: AI reasoning guidance
+  note: >
+    This document defines the internal recommendation
+    generation workflow of SafeSpace AI. It does not
+    establish independent regulatory requirements.

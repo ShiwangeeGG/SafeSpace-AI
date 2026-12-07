@@ -1,0 +1,100 @@
+gap_id: GAP-012
+
+gap_name: Non-functional Fire Pump
+
+category: Fire Fighting Systems
+
+affected_occupancies:
+  - Residential
+  - Hospital
+  - Assembly
+  - Mercantile
+  - Educational
+  - Industrial
+  - Hazardous
+  - Mixed Occupancy
+
+risk_level: Critical
+
+compliance_issue: >
+  A required firefighting pump is unavailable,
+  defective, inadequately maintained, or unable
+  to deliver the required firefighting water supply
+  under the applicable operating conditions.
+
+why_it_is_dangerous:
+  - Inadequate water supply during firefighting operations
+  - Reduced pressure or flow in hydrant systems
+  - Reduced effectiveness of firefighting installations
+  - Delayed firefighting response
+  - Increased risk of fire spreading before it can be controlled
+
+related_regulations:
+  - NBC Part 4 Section 5.1.2.1
+  - NBC Part 4 Section 5.1.2.2
+  - Static Water Storage Tanks
+  - Firefighting Pump House
+  - NBC Part 4 Table 7 - Minimum Requirements for Firefighting Installations
+
+related_risk_patterns:
+  - maintenance_failures
+
+immediate_actions:
+  - Treat an unavailable required fire pump as a critical fire safety impairment
+  - Inform the building management and responsible fire safety personnel
+  - Arrange assessment by a qualified fire protection professional
+  - Confirm whether an operational standby pump is available
+  - Follow the approved emergency and impairment procedures
+
+short_term_actions:
+  - Inspect the operational condition of required fire pumps
+  - Verify pump starting and stopping arrangements
+  - Check suction and delivery piping for visible defects or leakage
+  - Verify availability of the required firefighting water storage
+  - Assess pump performance against the approved design requirements
+  - Inspect associated valves, controls, electrical supply, and diesel engine arrangements where applicable
+  - Record test results and identified defects
+
+long_term_actions:
+  - Repair or replace defective firefighting pumps
+  - Restore the required pumping capacity and operating reliability
+  - Maintain the firefighting pump house in the required condition
+  - Establish documented inspection, testing, and maintenance procedures
+  - Maintain records of pump performance and corrective maintenance
+  - Verify that the installed pump arrangement matches the approved fire safety design
+
+high_priority_systems:
+  - Fire Pump System
+  - Static Fire Water Storage Tank
+  - Hydrant System
+  - Sprinkler System
+  - Fire Pump Control Panel
+
+priority_level: Critical
+
+retrieval_keywords:
+  - non-functional fire pump
+  - fire pump failure
+  - fire pump not starting
+  - defective firefighting pump
+  - inadequate fire water pressure
+  - insufficient firefighting water supply
+  - fire pump maintenance
+  - standby fire pump failure
+  - fire pump room defects
+
+source:
+  document: National Building Code of India 2016 Part 4
+  references:
+    - Section 5.1.2.1 - Static Water Storage Tanks
+    - Section 5.1.2.2 - Firefighting Pump House
+    - Table 7 - Minimum Requirements for Firefighting Installations
+  source_type: Technical code
+  note: >
+    Pump capacity and configuration depend on occupancy,
+    building characteristics, and applicable Table 7 requirements.
+    Pump house provisions include accessibility, fire separation,
+    ventilation, equipment arrangement, and installation requirements.
+    Verify the applicable provisions before making a compliance decision.
+
+  recommendation_source: SafeSpace AI Recommendation Layer

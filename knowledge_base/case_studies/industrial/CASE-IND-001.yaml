@@ -5,9 +5,9 @@ incident_name: Maharashtra Chemical Factory Fire
 incident_date: 2021
 
 location:
-city: Palghar
-state: Maharashtra
-country: India
+  city: Palghar
+  state: Maharashtra
+  country: India
 
 occupancy_type: Industrial
 
@@ -27,10 +27,10 @@ fatalities: 18
 injuries: 20+
 
 summary: >
-A major explosion followed by a fire occurred at a
-chemical manufacturing facility. The incident involved
-hazardous chemicals, rapid fire spread, and structural
-collapse.
+  A major explosion followed by a fire occurred at a
+  chemical manufacturing facility. The incident involved
+  hazardous chemicals, rapid fire spread, and structural
+  collapse.
 
 root_causes:
 

@@ -7,8 +7,8 @@ category: Ignition Sources
 risk_level: High
 
 risk_description: >
-Electrical faults, short circuits, overloaded
-circuits, and poor maintenance may initiate fires.
+  Electrical faults, short circuits, overloaded
+  circuits, and poor maintenance may initiate fires.
 
 why_it_is_dangerous:
 
@@ -60,4 +60,4 @@ retrieval_keywords:
 - electrical fire
 
 source:
-document: Risk Patterns Layer
+  document: Risk Patterns Layer

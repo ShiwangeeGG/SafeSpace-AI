@@ -1,0 +1,57 @@
+source_metadata:
+  folder: hospital
+  knowledge_domain: hospital_fire_safety
+  description: >
+    Source and scope information for hospital occupancy fire-safety
+    knowledge, including applicable regulatory provisions, occupancy
+    characteristics, evacuation considerations, and risk patterns.
+
+  primary_regulatory_sources:
+    - name: National Building Code of India 2016, Part 4
+      scope: >
+        Fire and life safety provisions relevant to institutional
+        and hospital buildings.
+      authority: Bureau of Indian Standards
+
+    - name: Maharashtra Fire Prevention and Life Safety Measures Act, 2006
+      scope: >
+        State-level fire prevention, life safety, inspection,
+        and compliance framework.
+      authority: Government of Maharashtra
+
+    - name: Maharashtra Fire Prevention and Life Safety Measures Rules, 2009
+      scope: >
+        Rules supporting implementation of the Maharashtra fire
+        prevention and life safety framework.
+      authority: Government of Maharashtra
+
+  knowledge_files:
+    legal_rules:
+      description: >
+        Hospital-related regulatory requirements and provisions.
+      file_pattern: "OCC-HOSP-*.yaml"
+
+    ai_guides:
+      description: >
+        Hospital occupancy characteristics, evacuation profiles,
+        and risk profiles used for contextual reasoning.
+
+  applicability:
+    occupancy_type: hospital
+    considerations:
+      - Patient mobility and dependency
+      - Critical care and life-support equipment
+      - Smoke movement and compartmentation
+      - Horizontal and phased evacuation
+      - Emergency power and fire protection systems
+
+  source_handling:
+    - Regulatory requirements must be distinguished from recommendations.
+    - Applicability must be checked against building characteristics.
+    - Local fire authority requirements must be considered where applicable.
+    - Do not invent regulatory clauses, dimensions, or thresholds.
+
+  limitations:
+    - This folder is not a substitute for the complete applicable regulations.
+    - Building-specific compliance requires verification against approved plans,
+      actual site conditions, and applicable authority requirements.

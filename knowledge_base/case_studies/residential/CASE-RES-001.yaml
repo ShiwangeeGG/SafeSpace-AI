@@ -5,9 +5,9 @@ incident_name: Crystal Tower Residential Fire
 incident_date: 2018-08-11
 
 location:
-city: Mumbai
-state: Maharashtra
-country: India
+  city: Mumbai
+  state: Maharashtra
+  country: India
 
 occupancy_type: Residential
 
@@ -26,11 +26,11 @@ fatalities: 4
 injuries: 16+
 
 summary: >
-A major fire occurred in a residential high-rise
-building. The fire spread rapidly through common
-areas and escape routes. Investigations highlighted
-blocked staircases, poor maintenance of fire safety
-systems, and challenges in occupant evacuation.
+  A major fire occurred in a residential high-rise
+  building. The fire spread rapidly through common
+  areas and escape routes. Investigations highlighted
+  blocked staircases, poor maintenance of fire safety
+  systems, and challenges in occupant evacuation.
 
 root_causes:
 

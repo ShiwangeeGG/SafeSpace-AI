@@ -5,9 +5,9 @@ incident_name: Dabwali School Fire
 incident_date: 1995-12-23
 
 location:
-city: Dabwali
-state: Haryana
-country: India
+  city: Dabwali
+  state: Haryana
+  country: India
 
 occupancy_type: Educational
 
@@ -27,11 +27,11 @@ fatalities: 442
 injuries: 100+
 
 summary: >
-A devastating fire occurred during a school annual
-function held inside a temporary tent structure.
-The fire rapidly spread through highly combustible
-tent materials, causing panic and a deadly crowd crush
-as occupants attempted to escape through limited exits.
+  A devastating fire occurred during a school annual
+  function held inside a temporary tent structure.
+  The fire rapidly spread through highly combustible
+  tent materials, causing panic and a deadly crowd crush
+  as occupants attempted to escape through limited exits.
 
 root_causes:
 

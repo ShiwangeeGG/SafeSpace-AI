@@ -5,9 +5,9 @@ incident_name: Dreams Mall Hospital Fire
 incident_date: 2021-03-26
 
 location:
-city: Mumbai
-state: Maharashtra
-country: India
+  city: Mumbai
+  state: Maharashtra
+  country: India
 
 occupancy_type: Mixed Use Commercial
 
@@ -28,11 +28,11 @@ fatalities: 11
 injuries: 70
 
 summary: >
-A fire originated in the Dreams Mall commercial
-complex and spread smoke into the Sunrise Hospital
-COVID facility located within the building. Most
-fatalities resulted from smoke inhalation among
-vulnerable patients rather than direct flame exposure.
+  A fire originated in the Dreams Mall commercial
+  complex and spread smoke into the Sunrise Hospital
+  COVID facility located within the building. Most
+  fatalities resulted from smoke inhalation among
+  vulnerable patients rather than direct flame exposure.
 
 root_causes:
 
@@ -59,7 +59,7 @@ risk_patterns:
 - Mixed occupancy risk
 - Smoke migration
 - Vulnerable occupant population
-- Complex evacuation requirements-
+- Complex evacuation requirements
 
 occupancy_risks:
 

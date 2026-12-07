@@ -5,9 +5,9 @@ incident_name: Ankleshwar Chemical Plant Fire
 incident_date: 2022
 
 location:
-city: Ankleshwar
-state: Gujarat
-country: India
+  city: Ankleshwar
+  state: Gujarat
+  country: India
 
 occupancy_type: Industrial
 
@@ -26,10 +26,10 @@ fatalities: Multiple
 injuries: Multiple
 
 summary: >
-A fire occurred within a chemical processing facility,
-highlighting the dangers of flammable chemical storage,
-process equipment failures, and hazardous industrial
-environments.
+  A fire occurred within a chemical processing facility,
+  highlighting the dangers of flammable chemical storage,
+  process equipment failures, and hazardous industrial
+  environments.
 
 root_causes:
 
